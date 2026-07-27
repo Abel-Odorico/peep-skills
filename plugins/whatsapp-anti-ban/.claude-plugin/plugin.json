@@ -1,0 +1,12 @@
+{
+  "name": "whatsapp-anti-ban",
+  "description": "Anti-ban pacing engine for WhatsApp automation (Evolution API, WAHA, any HTTP gateway): quiet hours, throttle+jitter, warm-up caps by number age, daily send cap, STOP-keyword opt-out. Redis/DB-backed shared state, fail-closed by design.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Abel Odorico",
+    "url": "https://github.com/Abel-Odorico"
+  },
+  "homepage": "https://github.com/Abel-Odorico/peep-skills",
+  "repository": "https://github.com/Abel-Odorico/peep-skills",
+  "skills": "./skills"
+}

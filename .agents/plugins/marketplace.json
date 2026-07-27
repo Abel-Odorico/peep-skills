@@ -101,6 +101,18 @@
       "category": "Developer Tools"
     },
     {
+      "name": "whatsapp-anti-ban",
+      "source": {
+        "source": "local",
+        "path": "./plugins/whatsapp-anti-ban"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
       "name": "pwa-craft",
       "source": {
         "source": "local",

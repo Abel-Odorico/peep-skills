@@ -20,6 +20,7 @@ claude plugin install analytics-craft@peep-skills
 claude plugin install web-push@peep-skills
 claude plugin install telegram-admin-bot@peep-skills
 claude plugin install multi-provider-ai@peep-skills
+claude plugin install whatsapp-anti-ban@peep-skills
 claude plugin install pwa-craft@peep-skills
 claude plugin install fastapi-auth@peep-skills
 claude plugin install caveman@peep-skills

@@ -203,6 +203,21 @@
       "homepage": "https://github.com/Abel-Odorico/peep-skills"
     },
     {
+      "name": "whatsapp-anti-ban",
+      "description": "Anti-ban pacing engine for WhatsApp automation: quiet hours, throttle+jitter, warm-up caps by number age, daily send cap, STOP-keyword opt-out.",
+      "author": {
+        "name": "Abel Odorico"
+      },
+      "category": "development",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/Abel-Odorico/peep-skills.git",
+        "path": "plugins/whatsapp-anti-ban",
+        "ref": "main"
+      },
+      "homepage": "https://github.com/Abel-Odorico/peep-skills"
+    },
+    {
       "name": "pwa-craft",
       "description": "Ship production PWAs with cache versioning, offline fallback, iOS support and install prompts.",
       "author": {
