@@ -1,0 +1,13 @@
+{
+  "name": "peep-agents",
+  "description": "Subagentes operacionais da VPS Peep: gestor (validador cético de trabalho concluído, roda o protocolo fable-judge) e deploy (executor de publicação com gate de autorização — só age com citação literal do usuário).",
+  "version": "1.0.0",
+  "author": {
+    "name": "Abel Odorico",
+    "url": "https://github.com/Abel-Odorico"
+  },
+  "homepage": "https://github.com/Abel-Odorico/peep-skills",
+  "repository": "https://github.com/Abel-Odorico/peep-skills",
+  "license": "MIT",
+  "agents": "./agents"
+}

@@ -47,6 +47,8 @@ claude plugin install ponytail@peep-skills
 claude plugin install fable@peep-skills
 ```
 
+O plugin `peep-agents` versiona os subagentes operacionais da VPS (`gestor` e `deploy`); veja `plugins/peep-agents/README.md` para ligar por symlink em `~/.claude/agents/`.
+
 O plugin `fable` (upstream MIT: [Sahir619/fable-method](https://github.com/Sahir619/fable-method)) traz quatro skills — `fable-method` (loop de trabalho por evidência), `fable-loop` (orquestração), `fable-judge` (verificação adversarial de trabalho concluído) e `fable-domain` (gerador de adaptadores de domínio) — mais `AGENTS.md` portátil para harnesses sem suporte a skills e `eval/` com os cenários-armadilha. Revisão upstream vendorada em `plugins/fable/UPSTREAM-REV`.
 
 ### Cursor

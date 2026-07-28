@@ -457,6 +457,21 @@
         "ref": "main"
       },
       "homepage": "https://github.com/Sahir619/fable-method"
+    },
+    {
+      "name": "peep-agents",
+      "description": "Subagentes operacionais da VPS Peep: gestor (validação cética de trabalho concluído) e deploy (publicação com gate de autorização).",
+      "author": {
+        "name": "Abel Odorico"
+      },
+      "category": "productivity",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/Abel-Odorico/peep-skills.git",
+        "path": "plugins/peep-agents",
+        "ref": "main"
+      },
+      "homepage": "https://github.com/Abel-Odorico/peep-skills"
     }
   ]
 }
