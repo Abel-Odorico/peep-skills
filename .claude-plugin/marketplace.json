@@ -442,6 +442,21 @@
         "ref": "main"
       },
       "homepage": "https://github.com/DietrichGebert/ponytail"
+    },
+    {
+      "name": "fable",
+      "description": "The Fable Workflow: evidence-driven problem-solving loop (fable-method), orchestration (fable-loop), adversarial verification of finished work (fable-judge), domain adapter generator (fable-domain).",
+      "author": {
+        "name": "Sahir619"
+      },
+      "category": "productivity",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/Abel-Odorico/peep-skills.git",
+        "path": "plugins/fable",
+        "ref": "main"
+      },
+      "homepage": "https://github.com/Sahir619/fable-method"
     }
   ]
 }

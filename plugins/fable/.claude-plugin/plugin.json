@@ -1,0 +1,13 @@
+{
+  "name": "fable",
+  "description": "The Fable Workflow: Claude Fable 5's working method as four skills. Think (fable-method: classify, define done, gather evidence, act surgically, verify by observation, report outcome-first), act (fable-loop), prove (fable-judge: adversarial verification of finished work — weakened tests, false completion, scope creep, unauthorized actions), grow (fable-domain). Ships its own eval scenarios.",
+  "version": "1.4.0",
+  "author": {
+    "name": "Sahir619",
+    "url": "https://github.com/Sahir619"
+  },
+  "homepage": "https://github.com/Abel-Odorico/peep-skills",
+  "repository": "https://github.com/Abel-Odorico/peep-skills",
+  "license": "MIT",
+  "skills": "./skills"
+}

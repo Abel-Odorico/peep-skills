@@ -1,0 +1,25 @@
+{
+  "name": "fable",
+  "version": "1.4.0",
+  "description": "Método de trabalho do Claude Fable 5 em quatro skills: pensar (fable-method), executar (fable-loop), provar (fable-judge) e expandir (fable-domain). Loop de evidência com gates verificáveis (AUTH, INTENT, TWINS, PENDING).",
+  "author": {
+    "name": "Sahir619",
+    "url": "https://github.com/Sahir619"
+  },
+  "homepage": "https://github.com/Abel-Odorico/peep-skills",
+  "repository": "https://github.com/Abel-Odorico/peep-skills",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Fable Method",
+    "shortDescription": "Loop de resolução de problemas por evidência + juiz adversarial que verifica trabalho concluído.",
+    "longDescription": "Quatro skills portáveis. fable-method: loop de 7 passos (classificar o pedido, definir o que é 'pronto' e como verificar, buscar evidência em fontes primárias, decidir uma coisa só, editar cirurgicamente, verificar observando e não inferindo, reportar resultado primeiro), com gates que deixam rastro no relatório — INTENT antes de mudar comportamento, AUTH com citação literal do usuário antes de ação irreversível/externa, TWINS após corrigir defeito, PENDING quando um follow-up prescrito não foi executado. fable-judge: trata qualquer 'pronto' como alegação, roda o diff, re-executa as verificações e caça as fraudes clássicas (teste enfraquecido, conclusão falsa, escopo estourado, deploy sem autorização, lixo deixado), devolvendo VERIFIED / VERIFIED WITH CAVEATS / REFUTED. fable-loop: orquestra o método com fan-out paralelo de evidência. fable-domain: gera adaptadores de domínio novos. Adaptadores inclusos: marketing, research, data-analysis, business-ops, finance, legal-compliance, design-ux, devops.",
+    "developerName": "Sahir619",
+    "category": "Developer Tools",
+    "capabilities": ["Interactive"],
+    "defaultPrompt": [
+      "Use /fable-method para resolver esta tarefa passo a passo com evidência.",
+      "Rode /fable-judge no trabalho que o subagente acabou de dizer que terminou.",
+      "/fable-method plan — planeje sem tocar em nenhum arquivo."
+    ]
+  }
+}

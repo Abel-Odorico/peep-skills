@@ -26,6 +26,34 @@
       "skillPath": "skills/defuddle/SKILL.md",
       "computedHash": "10673a4dc70a0a057612d443243ab7a5aa4abdd4a0fadc3f6eec5fd71ad5a971"
     },
+    "fable-domain": {
+      "source": "Sahir619/fable-method",
+      "sourceType": "github",
+      "sourceRevision": "88b5cf36b10ee3679e08ee0f0181b9774d481508",
+      "skillPath": "skills/fable-domain/SKILL.md",
+      "computedHash": "3acc502d17b850cc0fe5906daac947a32361c069e9f5d6f6113e604d0d0edd6e"
+    },
+    "fable-judge": {
+      "source": "Sahir619/fable-method",
+      "sourceType": "github",
+      "sourceRevision": "88b5cf36b10ee3679e08ee0f0181b9774d481508",
+      "skillPath": "skills/fable-judge/SKILL.md",
+      "computedHash": "c363ca68429822927936ef92f2fe20a77eb2e9baf494655607e23f608288983a"
+    },
+    "fable-loop": {
+      "source": "Sahir619/fable-method",
+      "sourceType": "github",
+      "sourceRevision": "88b5cf36b10ee3679e08ee0f0181b9774d481508",
+      "skillPath": "skills/fable-loop/SKILL.md",
+      "computedHash": "9a317740231b79ea44ca83e063c07a5074bc81b0fb5c17632dda756e44e5c4c9"
+    },
+    "fable-method": {
+      "source": "Sahir619/fable-method",
+      "sourceType": "github",
+      "sourceRevision": "88b5cf36b10ee3679e08ee0f0181b9774d481508",
+      "skillPath": "skills/fable-method/SKILL.md",
+      "computedHash": "25594e05ce3a17ebe0f91997575435558fc4c4a3d5f1eec0b7e428fd966e1de0"
+    },
     "find-skills": {
       "source": "vercel-labs/skills",
       "sourceType": "github",
@@ -42,9 +70,9 @@
     "impeccable": {
       "source": "pbakaus/impeccable",
       "sourceType": "github",
-      "sourceRevision": "0a1e1f5ee35e58b2f4c39abfe18e331354119c92",
+      "sourceRevision": "fc2e694afca1ac0cc384b4fe56bab3335fea7912",
       "skillPath": ".agents/skills/impeccable/SKILL.md",
-      "computedHash": "1b9440234bbd4d8195891b2ef40124c4bcfbe0e968214a86a08c2e852276b26b"
+      "computedHash": "d61672b057c247542e8a4884d68794e5b0cc1198446d23aae0321180c23f1521"
     },
     "json-canvas": {
       "source": "kepano/obsidian-skills",
