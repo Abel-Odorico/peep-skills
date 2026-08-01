@@ -1,0 +1,22 @@
+{
+  "name": "teia",
+  "description": "Auditoria de conectividade de um projeto web (PHP, Node, o que for): mapeia todo caminho como grafo, classifica cada página/endpoint/include em conectado, órfão, beco-sem-saída, ilha ou morto, e entrega plano de reconexão ou remoção segura.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Abel Odorico",
+    "url": "https://github.com/Abel-Odorico"
+  },
+  "homepage": "https://github.com/Abel-Odorico/peep-skills",
+  "repository": "https://github.com/Abel-Odorico/peep-skills",
+  "license": "MIT",
+  "skills": "./skills",
+  "interface": {
+    "displayName": "Teia",
+    "shortDescription": "Auditoria de conectividade — órfãos, ilhas e becos sem saída",
+    "longDescription": "Mapeia um projeto inteiro como grafo de navegação (páginas, endpoints, includes/libs), classifica cada nó em conectado, órfão, beco-sem-saída, ilha, duplicado ou morto, checa falso-positivo, e entrega tabela com recomendação (integrar, remover, fundir, manter) mais um plano de ondas seguro para produção viva.",
+    "developerName": "Abel Odorico",
+    "category": "Developer Tools",
+    "capabilities": ["Read"],
+    "defaultPrompt": ["Use a skill teia para auditar a conectividade deste projeto."]
+  }
+}

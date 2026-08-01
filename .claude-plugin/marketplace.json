@@ -472,6 +472,21 @@
         "ref": "main"
       },
       "homepage": "https://github.com/Abel-Odorico/peep-skills"
+    },
+    {
+      "name": "teia",
+      "description": "Auditoria de conectividade de um projeto web: mapeia todo caminho como grafo, classifica cada nó em conectado, órfão, beco-sem-saída, ilha, duplicado ou morto, e entrega plano de reconexão/remoção segura.",
+      "author": {
+        "name": "Abel Odorico"
+      },
+      "category": "development",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/Abel-Odorico/peep-skills.git",
+        "path": "plugins/teia",
+        "ref": "main"
+      },
+      "homepage": "https://github.com/Abel-Odorico/peep-skills"
     }
   ]
 }
