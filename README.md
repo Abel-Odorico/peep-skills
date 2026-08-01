@@ -45,6 +45,7 @@ claude plugin install obsidian@peep-skills
 claude plugin install impeccable@peep-skills
 claude plugin install ponytail@peep-skills
 claude plugin install fable@peep-skills
+claude plugin install teia@peep-skills
 ```
 
 O plugin `peep-agents` versiona os subagentes operacionais da VPS (`gestor` e `deploy`); veja `plugins/peep-agents/README.md` para ligar por symlink em `~/.claude/agents/`.
@@ -358,6 +359,19 @@ diff correto. Inclui as skills `ponytail`, `ponytail-review`, `ponytail-audit`,
 `ponytail-debt`, `ponytail-gain` e `ponytail-help`.
 
 > Original: [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) — MIT.
+
+### teia
+
+Auditoria de conectividade de um projeto web: extrai o grafo de navegação a
+partir do código-fonte, delega em 3 zonas read-only (páginas de UI,
+endpoints/crons, includes/scripts) e classifica cada nó em conectado, órfão,
+beco-sem-saída, ilha, duplicado ou morto. Entrega plano em ondas de risco
+crescente (trava → segurança → remoção → reconexão) pra fechar os buracos com
+segurança em produção viva.
+
+**Commands:** `/teia`
+
+Nascida da auditoria de conectividade do `gestorpeep.com` (2026-07-31).
 
 ---
 
