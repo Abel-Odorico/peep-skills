@@ -46,6 +46,7 @@ claude plugin install impeccable@peep-skills
 claude plugin install ponytail@peep-skills
 claude plugin install fable@peep-skills
 claude plugin install teia@peep-skills
+claude plugin install auto-version-on-stop@peep-skills
 ```
 
 O plugin `peep-agents` versiona os subagentes operacionais da VPS (`gestor` e `deploy`); veja `plugins/peep-agents/README.md` para ligar por symlink em `~/.claude/agents/`.
@@ -272,6 +273,16 @@ Complete auth for FastAPI: JWT + bcrypt, forgot/reset password with email, rate 
 **Covers:** `OAuth2PasswordBearer`, `python-multipart` requirement, `ExpiredSignatureError` before `JWTError`, `_utcnow()` helper (Python 3.12+), antisnoop 202 forgot-password, RFC email headers for Gmail delivery, STARTTLS on 587, token delete-before-create race safety, bcrypt rounds in tests, Alembic + legacy DDL coexistence.
 
 **Commands:** `/fastapi-auth`
+
+---
+
+### auto-version-on-stop
+
+Instala o hook Cursor `stop` de versionamento automático. Quando o agente termina uma sessão com mudanças grandes (≥5 arquivos ou ≥80 linhas), emite followup pedindo git commit — sem push, sem secrets, mensagem via HEREDOC.
+
+**Covers:** script Python bundlado; merge seguro em `.cursor/hooks.json` (preserva hooks existentes); instalação em projeto (padrão) ou `~/.cursor/`; limiares configuráveis no script; ignora `.env*` (exceto `.env.example`); `loop_limit: 2` para evitar loop de followups.
+
+**Commands:** `/auto-version-on-stop` · “instala o hook de versionamento” · “auto-version on stop”
 
 ---
 

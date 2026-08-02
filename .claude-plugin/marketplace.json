@@ -23,6 +23,21 @@
       "homepage": "https://github.com/Abel-Odorico/peep-skills"
     },
     {
+      "name": "auto-version-on-stop",
+      "description": "Instala o hook Cursor de versionamento automático: ao terminar uma sessão com mudanças grandes (≥5 arquivos ou ≥80 linhas), pede git commit sem push e sem secrets.",
+      "author": {
+        "name": "Abel Odorico"
+      },
+      "category": "productivity",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/Abel-Odorico/peep-skills.git",
+        "path": "plugins/auto-version-on-stop",
+        "ref": "main"
+      },
+      "homepage": "https://github.com/Abel-Odorico/peep-skills"
+    },
+    {
       "name": "caveman",
       "description": "Ultra-compressed communication mode. Cuts ~75% of tokens while keeping full technical accuracy by speaking like a caveman.",
       "author": {
@@ -37,6 +52,7 @@
       },
       "homepage": "https://github.com/JuliusBrussee/caveman"
     },
+
     {
       "name": "find-skills",
       "description": "Discover and install agent skills from the open skills ecosystem.",
