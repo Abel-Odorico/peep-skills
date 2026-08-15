@@ -1,0 +1,26 @@
+{
+  "name": "passkey-auth",
+  "version": "1.0.0",
+  "description": "Add passkey login (WebAuthn — Face ID, Touch ID, Windows Hello) with zero new dependencies: getPublicKey() gives you SPKI so you never parse CBOR. The 7 server-side checks, discoverable credentials, the sign-count clone check with synced-passkey caveat, and a synthetic test suite that proves the flow without a phone.",
+  "author": {
+    "name": "Abel Odorico",
+    "url": "https://github.com/Abel-Odorico"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Passkey Auth",
+    "shortDescription": "Passkey/WebAuthn login with no libraries: the 7 checks that matter, plus tests without a p…",
+    "longDescription": "Add passkey login (WebAuthn — Face ID, Touch ID, Windows Hello) to any server-rendered app with zero new dependencies. Covers the SPKI shortcut that avoids CBOR parsing, the 7 server-side verifications, discoverable credentials so users type no email, the sign-count clone check and why synced passkeys report zero, passkey-as-full-login versus second factor, and a synthetic test suite that proves the whole flow without touching a device.",
+    "developerName": "Abel Odorico",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Adicione login por passkey (Face ID) neste projeto usando a skill Passkey Auth."
+    ]
+  },
+  "homepage": "https://github.com/Abel-Odorico/peep-skills",
+  "repository": "https://github.com/Abel-Odorico/peep-skills"
+}

@@ -22,6 +22,7 @@ claude plugin install telegram-admin-bot@peep-skills
 claude plugin install multi-provider-ai@peep-skills
 claude plugin install whatsapp-anti-ban@peep-skills
 claude plugin install pwa-craft@peep-skills
+claude plugin install passkey-auth@peep-skills
 claude plugin install fastapi-auth@peep-skills
 claude plugin install caveman@peep-skills
 claude plugin install find-skills@peep-skills
@@ -262,6 +263,16 @@ Ship a production PWA: cache versioning, network-first API + cache-first assets,
 **Covers:** SW registration in `main.jsx` (not `App.jsx`), cache version bump pattern, `clients.claim()` only (never `w.navigate()`), `useInstallPrompt` hook for Android + iOS, `viewport-fit=cover` for safe area, `manifest.json` with screenshots, offline.html pre-cache, and 7 gotchas including the `skipWaiting` + navigate reload loop.
 
 **Commands:** `/pwa-craft`
+
+---
+
+### passkey-auth
+
+Passkey login (WebAuthn — Face ID, Touch ID, Windows Hello) with **zero new dependencies**.
+
+**Covers:** the `getPublicKey()` shortcut that skips CBOR parsing entirely, SPKI → PEM → `openssl_verify`, the 7 server-side checks (challenge single-use + purpose-scoped, exact origin match, rpIdHash, UP, **UV verified server-side**, signature), discoverable credentials so no email is typed at login, `sign_count` clone detection and why iCloud-synced passkeys always report 0, passkey-as-full-login vs second factor, and a synthetic test suite (9 cases, including 7 refusals) that proves the flow without any device.
+
+**Commands:** `/passkey-auth`
 
 ---
 

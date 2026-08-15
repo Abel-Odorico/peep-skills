@@ -487,6 +487,21 @@
         "ref": "main"
       },
       "homepage": "https://github.com/Abel-Odorico/peep-skills"
+    },
+    {
+      "name": "passkey-auth",
+      "description": "Passkey/WebAuthn login (Face ID, Touch ID, Windows Hello) with zero new dependencies: the SPKI shortcut that avoids CBOR, the 7 server-side checks, and a synthetic test suite that needs no device.",
+      "author": {
+        "name": "Abel Odorico"
+      },
+      "category": "development",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/Abel-Odorico/peep-skills.git",
+        "path": "plugins/passkey-auth",
+        "ref": "main"
+      },
+      "homepage": "https://github.com/Abel-Odorico/peep-skills"
     }
   ]
 }
