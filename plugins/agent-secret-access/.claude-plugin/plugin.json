@@ -1,0 +1,12 @@
+{
+  "name": "agent-secret-access",
+  "description": "Give an AI agent real access to a password vault without ever handing it a secret: scoped API tokens instead of forged sessions, metadata reads, create-with-pending-value, one-time delivery links, per-origin audit (human vs agent vs cli), and the failure modes that leak anyway.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Abel Odorico",
+    "url": "https://github.com/Abel-Odorico"
+  },
+  "homepage": "https://github.com/Abel-Odorico/peep-skills",
+  "repository": "https://github.com/Abel-Odorico/peep-skills",
+  "skills": "./skills"
+}

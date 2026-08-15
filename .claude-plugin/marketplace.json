@@ -502,6 +502,21 @@
         "ref": "main"
       },
       "homepage": "https://github.com/Abel-Odorico/peep-skills"
+    },
+    {
+      "name": "agent-secret-access",
+      "description": "Connect an AI agent to a password vault without ever handing it a secret value: scoped API tokens instead of forged sessions, one-time delivery links, create-with-pending-value, and audit that separates human from agent.",
+      "author": {
+        "name": "Abel Odorico"
+      },
+      "category": "development",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/Abel-Odorico/peep-skills.git",
+        "path": "plugins/agent-secret-access",
+        "ref": "main"
+      },
+      "homepage": "https://github.com/Abel-Odorico/peep-skills"
     }
   ]
 }

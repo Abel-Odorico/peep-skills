@@ -1,0 +1,26 @@
+{
+  "name": "agent-secret-access",
+  "version": "1.0.0",
+  "description": "Give an AI agent real access to a password vault without ever handing it a secret: scoped API tokens instead of forged sessions, metadata reads, create-with-pending-value, one-time delivery links, per-origin audit (human vs agent vs cli), and the failure modes that leak anyway.",
+  "author": {
+    "name": "Abel Odorico",
+    "url": "https://github.com/Abel-Odorico"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Agent Secret Access",
+    "shortDescription": "Connect an agent to a vault without ever giving it a secret value.",
+    "longDescription": "Design pattern and implementation guide for connecting an LLM agent to a password vault or secret store. Covers scoped API tokens instead of forged sessions, metadata-only reads with masked values, creating records with a pending value for the human to fill, one-time single-use delivery links with atomic consumption, audit trails that separate human from agent from CLI, loopback-only exposure, and the API ergonomics that make a model get it right on the first call.",
+    "developerName": "Abel Odorico",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Conecte o agente ao cofre usando a skill Agent Secret Access."
+    ]
+  },
+  "homepage": "https://github.com/Abel-Odorico/peep-skills",
+  "repository": "https://github.com/Abel-Odorico/peep-skills"
+}

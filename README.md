@@ -23,6 +23,7 @@ claude plugin install multi-provider-ai@peep-skills
 claude plugin install whatsapp-anti-ban@peep-skills
 claude plugin install pwa-craft@peep-skills
 claude plugin install passkey-auth@peep-skills
+claude plugin install agent-secret-access@peep-skills
 claude plugin install fastapi-auth@peep-skills
 claude plugin install caveman@peep-skills
 claude plugin install find-skills@peep-skills
@@ -263,6 +264,16 @@ Ship a production PWA: cache versioning, network-first API + cache-first assets,
 **Covers:** SW registration in `main.jsx` (not `App.jsx`), cache version bump pattern, `clients.claim()` only (never `w.navigate()`), `useInstallPrompt` hook for Android + iOS, `viewport-fit=cover` for safe area, `manifest.json` with screenshots, offline.html pre-cache, and 7 gotchas including the `skipWaiting` + navigate reload loop.
 
 **Commands:** `/pwa-craft`
+
+---
+
+### agent-secret-access
+
+Let an AI agent work a password vault **without ever receiving a secret value**.
+
+**Covers:** why encryption doesn't protect you from the recipient (the value lands in provider logs, session history on disk, and the chat), scoped API tokens instead of forged sessions (`assumeApiUser` for RBAC without a cookie), token hashed with the clear value written straight to a 0600 file and never printed, one-time delivery links with atomic single-use consumption and authorization re-checked on open, create-with-pending-value so the agent classifies and the human fills, loopback-only exposure plus the Certbot 301 trap, audit columns that separate human/agent/cli (and the two traps: user id read from a session that doesn't exist, UTC vs local timestamps), LLM-friendly API ergonomics (input aliases, partial updates, errors that list valid options, no DELETE), and tool descriptions as policy.
+
+**Commands:** `/agent-secret-access`
 
 ---
 
