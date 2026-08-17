@@ -1,0 +1,22 @@
+{
+  "name": "auto-version-on-stop",
+  "description": "Instala o hook Cursor de versionamento automático: ao terminar uma sessão com mudanças grandes, pede um git commit seguindo o protocolo do repositório.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Abel Odorico",
+    "url": "https://github.com/Abel-Odorico"
+  },
+  "homepage": "https://github.com/Abel-Odorico/peep-skills",
+  "repository": "https://github.com/Abel-Odorico/peep-skills",
+  "license": "MIT",
+  "skills": "./skills",
+  "interface": {
+    "displayName": "Auto Version on Stop",
+    "shortDescription": "Hook Cursor: versiona ao fim de mudanças grandes",
+    "longDescription": "Instala um stop hook no projeto (ou globalmente) que, ao fim de uma sessão do agente com ≥5 arquivos ou ≥80 linhas alteradas, emite followup pedindo git commit — sem push, sem secrets, com mensagem via HEREDOC.",
+    "developerName": "Abel Odorico",
+    "category": "Developer Tools",
+    "capabilities": ["Read", "Write"],
+    "defaultPrompt": ["Use a skill auto-version-on-stop para instalar o hook de versionamento neste projeto."]
+  }
+}
