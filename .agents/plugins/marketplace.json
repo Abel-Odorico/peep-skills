@@ -399,6 +399,18 @@
         "authentication": "ON_INSTALL"
       },
       "category": "Developer Tools"
+    },
+    {
+      "name": "hostinger-php-mysql-addon",
+      "source": {
+        "source": "local",
+        "path": "./plugins/hostinger-php-mysql-addon"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
     }
   ]
 }

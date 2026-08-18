@@ -1,0 +1,4 @@
+interface:
+  display_name: "Hostinger PHP + MySQL addon"
+  short_description: "Sobe PHP/MySQL no hPanel: addon isolado, pasta do app, banco e teste até 200"
+  default_prompt: "Usando a skill hostinger-php-mysql-addon, hospede este site PHP/MySQL na Hostinger compartilhada: subdomínio addon isolado (não pasta do domínio pai), app numa pasta dentro do public_html com stubs na raiz, MySQL com migrate e seed:content, .env em APPDIR/ com DB_HOST=localhost, e só declare no ar quando curl da home for 200 com o HTML do produto."

@@ -1,0 +1,27 @@
+{
+  "name": "hostinger-php-mysql-addon",
+  "version": "1.0.0",
+  "description": "Hospeda PHP/MySQL no compartilhado Hostinger: subdomínio addon isolado, pasta do app fora da raiz web, MySQL com migrate/seed, .env no lugar certo e teste até HTTP 200. Não é VPS nem WordPress.",
+  "author": {
+    "name": "Abel Odorico",
+    "url": "https://github.com/Abel-Odorico"
+  },
+  "license": "MIT",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Hostinger PHP + MySQL addon",
+    "shortDescription": "Sobe PHP/MySQL no hPanel: addon isolado, pasta do app, banco e teste até 200",
+    "longDescription": "Hospeda PHP/MySQL no compartilhado Hostinger: subdomínio addon isolado, pasta do app fora da raiz web, MySQL com migrate/seed, .env no lugar certo e teste até HTTP 200. Não é VPS nem WordPress.",
+    "developerName": "Abel Odorico",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Use hostinger-php-mysql-addon para hospedar este PHP na Hostinger compartilhada."
+    ]
+  },
+  "homepage": "https://github.com/Abel-Odorico/peep-skills",
+  "repository": "https://github.com/Abel-Odorico/peep-skills"
+}

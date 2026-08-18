@@ -1,0 +1,13 @@
+{
+  "name": "hostinger-php-mysql-addon",
+  "description": "Hospeda PHP/MySQL no compartilhado Hostinger: subdomínio addon isolado, pasta do app fora da raiz web, MySQL com migrate/seed, .env no lugar certo e teste até HTTP 200. Não é VPS nem WordPress.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Abel Odorico",
+    "url": "https://github.com/Abel-Odorico"
+  },
+  "homepage": "https://github.com/Abel-Odorico/peep-skills",
+  "repository": "https://github.com/Abel-Odorico/peep-skills",
+  "license": "MIT",
+  "skills": "./skills"
+}
