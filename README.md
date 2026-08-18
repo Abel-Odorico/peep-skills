@@ -48,6 +48,7 @@ claude plugin install impeccable@peep-skills
 claude plugin install ponytail@peep-skills
 claude plugin install fable@peep-skills
 claude plugin install teia@peep-skills
+claude plugin install peepconnect-php-admin-spa@peep-skills
 ```
 
 O plugin `peep-agents` versiona os subagentes operacionais da VPS (`gestor` e `deploy`); veja `plugins/peep-agents/README.md` para ligar por symlink em `~/.claude/agents/`.
@@ -394,6 +395,18 @@ segurança em produção viva.
 **Commands:** `/teia`
 
 Nascida da auditoria de conectividade do `gestorpeep.com` (2026-07-31).
+
+### peepconnect-php-admin-spa
+
+Encaixa um admin React (Vite) em um site PHP/Blade/MySQL já existente: mesma
+sessão do painel, API JSON, CRM Kanban com coluna **Entrada** para leads sem
+temperatura, e catálogos vivos de OpenRouter (modelos `:free` + roteador
+`openrouter/free`), GPT-5.6 Sol/Terra/Luna e Gemini 3.x. Não clona
+Clerk, Turso nem Express — isso é `peepconnect-model-designer-panel`.
+
+**Commands:** `/peepconnect-php-admin-spa`
+
+Nascida da implementação Sarsur Consultoria (2026-08).
 
 ---
 

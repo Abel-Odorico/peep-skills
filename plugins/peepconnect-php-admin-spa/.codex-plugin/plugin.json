@@ -1,0 +1,27 @@
+{
+  "name": "peepconnect-php-admin-spa",
+  "version": "1.0.0",
+  "description": "Admin React (Vite) em site PHP/Blade/MySQL existente: sessão do painel, API JSON, CRM Kanban com coluna Entrada, catálogos vivos OpenRouter (gratuitos + openrouter/free), GPT-5.6 Sol/Terra/Luna e Gemini 3.x. Não clona Clerk/Turso/Express.",
+  "author": {
+    "name": "Abel Odorico",
+    "url": "https://github.com/Abel-Odorico"
+  },
+  "license": "MIT",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "PeepConnect PHP Admin SPA",
+    "shortDescription": "Admin React + CRM em site PHP/MySQL, com OpenRouter grátis e GPT-5.6",
+    "longDescription": "Admin React (Vite) em site PHP/Blade/MySQL existente: sessão do painel, API JSON, CRM Kanban com coluna Entrada, catálogos vivos OpenRouter (gratuitos + openrouter/free), GPT-5.6 Sol/Terra/Luna e Gemini 3.x. Não clona Clerk/Turso/Express.",
+    "developerName": "Abel Odorico",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Use peepconnect-php-admin-spa neste projeto PHP."
+    ]
+  },
+  "homepage": "https://github.com/Abel-Odorico/peep-skills",
+  "repository": "https://github.com/Abel-Odorico/peep-skills"
+}
