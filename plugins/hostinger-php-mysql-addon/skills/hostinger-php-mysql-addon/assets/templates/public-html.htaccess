@@ -1,0 +1,19 @@
+DirectoryIndex index.php
+Options -Indexes
+
+<Files ".env">
+    Require all denied
+</Files>
+<FilesMatch "^(composer\.(json|lock)|package(-lock)?\.json|\.gitignore)$">
+    Require all denied
+</FilesMatch>
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /
+    RewriteCond %{REQUEST_URI} !^/$
+    RewriteCond %{REQUEST_URI} !^/index\.php$
+    RewriteCond %{REQUEST_URI} !^/default\.php$
+    RewriteCond %{REQUEST_URI} !^/APPDIR/public/
+    RewriteRule ^(.*)$ APPDIR/public/$1 [L]
+</IfModule>

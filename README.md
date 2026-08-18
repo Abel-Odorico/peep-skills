@@ -24,6 +24,7 @@ claude plugin install whatsapp-anti-ban@peep-skills
 claude plugin install pwa-craft@peep-skills
 claude plugin install passkey-auth@peep-skills
 claude plugin install agent-secret-access@peep-skills
+claude plugin install hostinger-php-mysql-addon@peep-skills
 claude plugin install fastapi-auth@peep-skills
 claude plugin install caveman@peep-skills
 claude plugin install find-skills@peep-skills
@@ -394,6 +395,20 @@ segurança em produção viva.
 **Commands:** `/teia`
 
 Nascida da auditoria de conectividade do `gestorpeep.com` (2026-07-31).
+
+
+### hostinger-php-mysql-addon
+
+Hospeda um site PHP/MySQL no **compartilhado Hostinger** (hPanel): subdomínio
+como **addon isolado** (não pasta no `public_html` do domínio pai), app numa
+pasta dentro do `public_html` com stubs na raiz, MySQL com migrate +
+`seed:content`, `.env` em `APPDIR/` (`DB_HOST=localhost`) e teste até a home
+responder HTTP 200 com o HTML do produto. Não é VPS Nginx/rsync. Não instala
+WordPress.
+
+**Commands:** `/hostinger-php-mysql-addon`
+
+Nascida do deploy Sarsur Consultoria em `sarsur.peep.net.br` (2026-08).
 
 ---
 

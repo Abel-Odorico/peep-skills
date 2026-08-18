@@ -517,6 +517,21 @@
         "ref": "main"
       },
       "homepage": "https://github.com/Abel-Odorico/peep-skills"
+    },
+    {
+      "name": "hostinger-php-mysql-addon",
+      "description": "Hospeda PHP/MySQL no compartilhado Hostinger: subdomínio addon isolado, pasta do app fora da raiz web, MySQL com migrate/seed, .env no lugar certo e teste até HTTP 200. Não é VPS nem WordPress.",
+      "author": {
+        "name": "Abel Odorico"
+      },
+      "category": "development",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/Abel-Odorico/peep-skills.git",
+        "path": "plugins/hostinger-php-mysql-addon",
+        "ref": "main"
+      },
+      "homepage": "https://github.com/Abel-Odorico/peep-skills"
     }
   ]
 }
