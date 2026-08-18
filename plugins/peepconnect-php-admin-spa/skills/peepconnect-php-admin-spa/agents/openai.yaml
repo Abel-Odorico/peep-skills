@@ -1,0 +1,4 @@
+interface:
+  display_name: "PeepConnect PHP Admin SPA"
+  short_description: "Admin React + CRM em site PHP/MySQL, com OpenRouter grátis e GPT-5.6"
+  default_prompt: "Usando a skill peepconnect-php-admin-spa, encaixe o admin React no site PHP existente, com sessão atual, Kanban na coluna Entrada e catálogos vivos de OpenRouter/GPT-5.6/Gemini. Não clone Clerk, Turso ou Express."
