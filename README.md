@@ -48,6 +48,7 @@ claude plugin install impeccable@peep-skills
 claude plugin install ponytail@peep-skills
 claude plugin install fable@peep-skills
 claude plugin install teia@peep-skills
+claude plugin install abel-design-language@peep-skills
 ```
 
 O plugin `peep-agents` versiona os subagentes operacionais da VPS (`gestor` e `deploy`); veja `plugins/peep-agents/README.md` para ligar por symlink em `~/.claude/agents/`.
