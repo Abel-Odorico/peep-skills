@@ -151,6 +151,39 @@ Biblioteca pra sair do default. Escolha pelo mecanismo da §2.
 9. **Mapa de fluxo** — nós e arestas em SVG inline, rótulo em cada aresta, nó ativo destacado. Nunca imagem raster de diagrama.
 10. **Lista densa com filtro** — pra inventário; tabela vira card só no mobile.
 
+**Split fixo — scroll-spy, não clique.** Validado 24/08 trocando o percurso de
+etapas (arquétipo 5, abas) por split fixo (arquétipo 2) na mesma peça: o
+diagrama sticky destaca a etapa sozinho, sem depender de clique — e os
+painéis do lado que rola ficam **todos visíveis o tempo todo** (nunca
+`[hidden]`), que é o que resolve de vez a armadilha #8 (impressão perdendo
+painel escondido) sem precisar de regra de `@media print` separada.
+
+```js
+var passos=[].slice.call(document.querySelectorAll(".stepitem")),
+    paineis=[].slice.call(document.querySelectorAll(".panel"));
+function marcar(id){
+  passos.forEach(function(a){
+    if(a.dataset.step===id)a.setAttribute("aria-current","true");
+    else a.removeAttribute("aria-current");
+  });
+}
+var vistos=new Map();
+var spy=new IntersectionObserver(function(ents){
+  ents.forEach(function(e){vistos.set(e.target.id,e.intersectionRatio)});
+  var top=null,max=0;
+  vistos.forEach(function(r,id){if(r>max){max=r;top=id}});
+  if(top)marcar(top);
+},{rootMargin:"-30% 0px -55% 0px",threshold:[0,.25,.5,.75,1]});
+paineis.forEach(function(p){spy.observe(p)});
+```
+
+`rootMargin` assimétrico (`-30%`/`-55%`) é o que faz o marco trocar perto do
+topo da viewport, não no centro — senão o painel muda tarde demais, já com o
+próximo início visível. Nav vira `<a href="#painel">` (não `<button
+role="tab">`): funciona sem JS por âncora nativa, `aria-current` no lugar de
+`aria-selected`, `scroll-margin-block-start` no painel pra não ficar atrás
+do header sticky ao pular.
+
 ## 9. Diagrama é conteúdo, não ilustração
 
 Quando a peça explica um mecanismo, o diagrama é o protagonista:
