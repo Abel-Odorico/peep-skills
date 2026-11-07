@@ -38,6 +38,7 @@ claude plugin install security-review@peep-skills
 claude plugin install security-hardening-loop@peep-skills
 claude plugin install mjolnir@peep-skills
 claude plugin install archify@peep-skills
+claude plugin install tv-dashboard@peep-skills
 claude plugin install scroll-world@peep-skills
 claude plugin install seo-mestre@peep-skills
 claude plugin install watch@peep-skills
@@ -285,6 +286,16 @@ Passkey login (WebAuthn — Face ID, Touch ID, Windows Hello) with **zero new de
 **Covers:** the `getPublicKey()` shortcut that skips CBOR parsing entirely, SPKI → PEM → `openssl_verify`, the 7 server-side checks (challenge single-use + purpose-scoped, exact origin match, rpIdHash, UP, **UV verified server-side**, signature), discoverable credentials so no email is typed at login, `sign_count` clone detection and why iCloud-synced passkeys always report 0, passkey-as-full-login vs second factor, and a synthetic test suite (9 cases, including 7 refusals) that proves the flow without any device.
 
 **Commands:** `/passkey-auth`
+
+---
+
+### tv-dashboard
+
+TV / presentation dashboards for SaaS that **run by themselves on a TV** — animated, branded and safe.
+
+**Covers:** one read-only data function shared by the screen and the API (`GET /api/v1/painel/tv`), per-account isolation (detail only for the owner, platform totals as counts only, no personal names), a fixed 1920×1080 stage scaled like a slide, indicator rotation with D3 entrance choreography plus perpetual loops, stock-ticker strip, device tokens with minimal scope sent only in headers, Netflix-style pairing by code + QR (one-time delivery, rate limits), `#k=` direct links that never reach server logs, Android TV WebView embedding without a native bridge, old TV browser compatibility, and verification with screenshots, GIFs and curl isolation tests. Content in Portuguese.
+
+**Commands:** `/tv-dashboard`
 
 ---
 

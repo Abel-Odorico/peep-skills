@@ -1,0 +1,12 @@
+{
+  "name": "tv-dashboard",
+  "description": "TV / presentation dashboards for SaaS: a full-screen panel that runs by itself on a TV, animated D3 indicators in rotation, a stock-ticker strip, per-account data isolation, device tokens with minimal scope, Netflix-style pairing by code + QR, a #fragment direct link, a JSON API from the same data function, and Android TV WebView embedding.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Abel Odorico",
+    "url": "https://github.com/Abel-Odorico"
+  },
+  "homepage": "https://github.com/Abel-Odorico/peep-skills",
+  "repository": "https://github.com/Abel-Odorico/peep-skills",
+  "skills": "./skills"
+}
