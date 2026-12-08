@@ -77,6 +77,8 @@ Cada zona vira uma chamada de subagente read-only (Task/Agent tool), template co
 - referência em `.js`, manifest, template de e-mail/WhatsApp gravado no banco
 - alcançado só por token público (checkout, portal, pagamento) — é entrypoint, não órfão
 - endpoint chamado só por serviço externo (gateway de pagamento, cron de terceiro) — confirmar por URL gravada em config/banco, não só por grep no próprio repo
+- cron chamado pelo agendador do servidor — confirmar periodicidade, usuário e ao menos uma execução observada, mesmo que o endpoint web esteja bloqueado
+- webhook de pagamento que retorna HTTP 200 — confirmar também o resultado da aplicação e a baixa local; entrega HTTP não prova conciliação
 
 Cada achado sai com **nível de confiança** explícito. Sem confiança alta, não recomenda remoção.
 

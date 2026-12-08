@@ -49,6 +49,7 @@ Mecanismos típicos, quando o contexto local confirmar qual se aplica:
 - `curl -sI https://<dominio>` — esperar 200/302
 - Testar 1–2 páginas afetadas pela mudança (`curl -s` e procurar marcador da alteração)
 - Docker/systemd: `docker logs --tail 30` ou `journalctl -u <serviço> -n 30` sem erro novo
+- Pagamentos: confirme a revisão implantada, a execução da conciliação no usuário correto e a visibilidade real no checkout. Trate ativação de gateway e cobrança de produção como ações com autorização própria. Use as skills `integrar-appmax` e `integrar-efi` conforme o provedor.
 - Se quebrou: reportar imediatamente com erro exato; sugerir rollback (`git revert` + redeploy) mas só executar se autorizado no prompt
 
 ## Formato de resposta

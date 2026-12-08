@@ -50,6 +50,7 @@ claude plugin install ponytail@peep-skills
 claude plugin install fable@peep-skills
 claude plugin install teia@peep-skills
 claude plugin install abel-design-language@peep-skills
+claude plugin install peep-payments@peep-skills
 ```
 
 O plugin `peep-agents` versiona os subagentes operacionais da VPS (`gestor` e `deploy`); veja `plugins/peep-agents/README.md` para ligar por symlink em `~/.claude/agents/`.
@@ -82,6 +83,18 @@ Os runtimes Python opcionais e fixados por commit podem ser instalados em
 ambientes virtuais isolados com `scripts/install-runtime-tools.sh`.
 
 ## Plugins
+
+### peep-payments
+
+Duas skills para Pix no checkout: `integrar-appmax` cobre credenciais de
+lojista, webhooks e falhas na baixa. `integrar-efi` cobre certificados,
+homologação e conciliação por consulta à API. Veja o
+[registro operacional e os aprendizados](docs/operacao-pix-appmax-efi.md).
+
+**Codex:** `$integrar-appmax` · `$integrar-efi`.
+**Claude Code:** `/peep-payments:integrar-appmax` · `/peep-payments:integrar-efi`.
+
+---
 
 ### forge-agent-loop
 

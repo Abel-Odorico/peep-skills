@@ -1,0 +1,27 @@
+{
+  "name": "peep-payments",
+  "version": "1.0.0",
+  "description": "Configure e concilie Pix da Appmax e da Efí, da homologação à baixa no checkout.",
+  "author": {
+    "name": "Abel Odorico",
+    "url": "https://github.com/Abel-Odorico"
+  },
+  "homepage": "https://github.com/Abel-Odorico/peep-skills",
+  "repository": "https://github.com/Abel-Odorico/peep-skills",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Peep Payments",
+    "shortDescription": "Configure e concilie Pix da Appmax e da Efí, da homologação à baixa no checkout.",
+    "longDescription": "Guias operacionais para integrar Appmax e Efí, diagnosticar webhooks e conciliar Pix por consulta autenticada sem expor credenciais.",
+    "developerName": "Abel Odorico",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Diagnostique por que um Pix aprovado na Appmax continua pendente no meu checkout.",
+      "Configure e valide a conciliação Pix da Efí pela API."
+    ]
+  }
+}

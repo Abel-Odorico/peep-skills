@@ -1,0 +1,12 @@
+{
+  "name": "peep-payments",
+  "version": "1.0.0",
+  "description": "Configure e concilie Pix da Appmax e da Efí, da homologação à baixa no checkout.",
+  "author": {
+    "name": "Abel Odorico",
+    "url": "https://github.com/Abel-Odorico"
+  },
+  "homepage": "https://github.com/Abel-Odorico/peep-skills",
+  "repository": "https://github.com/Abel-Odorico/peep-skills",
+  "skills": "./skills/"
+}
