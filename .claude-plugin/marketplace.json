@@ -562,6 +562,22 @@
         "ref": "main"
       },
       "homepage": "https://github.com/Abel-Odorico/peep-skills"
+    },
+    {
+      "name": "peep-email",
+      "description": "Organize caixas de e-mail, configure filtros do Gmail e mantenha a triagem por projeto.",
+      "author": {
+        "name": "Abel Odorico",
+        "url": "https://github.com/Abel-Odorico"
+      },
+      "category": "productivity",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/Abel-Odorico/peep-skills.git",
+        "path": "plugins/peep-email",
+        "ref": "main"
+      },
+      "homepage": "https://github.com/Abel-Odorico/peep-skills"
     }
   ]
 }

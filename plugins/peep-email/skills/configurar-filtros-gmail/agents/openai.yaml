@@ -1,0 +1,4 @@
+interface:
+  display_name: "Configurar filtros do Gmail"
+  short_description: "Criar e validar filtros e marcadores no Gmail"
+  default_prompt: "Use $configurar-filtros-gmail para ativar as regras aprovadas e classificar o histórico."

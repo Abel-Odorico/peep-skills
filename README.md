@@ -51,6 +51,7 @@ claude plugin install fable@peep-skills
 claude plugin install teia@peep-skills
 claude plugin install abel-design-language@peep-skills
 claude plugin install peep-payments@peep-skills
+claude plugin install peep-email@peep-skills
 ```
 
 O plugin `peep-agents` versiona os subagentes operacionais da VPS (`gestor` e `deploy`); veja `plugins/peep-agents/README.md` para ligar por symlink em `~/.claude/agents/`.
@@ -83,6 +84,16 @@ Os runtimes Python opcionais e fixados por commit podem ser instalados em
 ambientes virtuais isolados com `scripts/install-runtime-tools.sh`.
 
 ## Plugins
+
+### peep-email
+
+Três skills para auditar a caixa, configurar filtros do Gmail e manter triagem, arquivo anual e estados de processamento. Veja a [documentação de organização de e-mails](docs/organizacao-de-emails.md).
+
+**Codex** · `$organizar-caixa-de-email` · `$configurar-filtros-gmail` · `$manter-triagem-email`.
+
+**Claude Code** · `/peep-email:organizar-caixa-de-email` · `/peep-email:configurar-filtros-gmail` · `/peep-email:manter-triagem-email`.
+
+---
 
 ### peep-payments
 

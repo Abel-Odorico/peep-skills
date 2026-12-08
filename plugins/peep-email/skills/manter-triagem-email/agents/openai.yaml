@@ -1,0 +1,4 @@
+interface:
+  display_name: "Manter triagem de e-mail"
+  short_description: "Operar triagem, arquivo anual e rotinas de e-mail"
+  default_prompt: "Use $manter-triagem-email para manter a fila de ação e verificar as rotinas da caixa."

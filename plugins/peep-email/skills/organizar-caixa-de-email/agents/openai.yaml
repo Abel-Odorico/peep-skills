@@ -1,0 +1,4 @@
+interface:
+  display_name: "Organizar caixa de e-mail"
+  short_description: "Auditar e desenhar a organização da caixa"
+  default_prompt: "Use $organizar-caixa-de-email para propor a estrutura e migrar os marcadores deste projeto."

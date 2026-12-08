@@ -1,0 +1,27 @@
+{
+  "name": "peep-email",
+  "version": "1.0.0",
+  "description": "Organize caixas de e-mail, configure filtros do Gmail e mantenha a triagem por projeto.",
+  "author": {
+    "name": "Abel Odorico",
+    "url": "https://github.com/Abel-Odorico"
+  },
+  "homepage": "https://github.com/Abel-Odorico/peep-skills",
+  "repository": "https://github.com/Abel-Odorico/peep-skills",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Peep Email",
+    "shortDescription": "Organize e-mails e mantenha a triagem por projeto.",
+    "longDescription": "Audite marcadores, configure filtros do Gmail, classifique o histórico e mantenha rotinas de e-mail com validação.",
+    "developerName": "Abel Odorico",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Organize os marcadores e preserve as automações desta caixa de e-mail.",
+      "Valide os filtros do Gmail e aplique os marcadores ao histórico autorizado."
+    ]
+  }
+}
