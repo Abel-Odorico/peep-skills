@@ -2,6 +2,8 @@
 
 Portable agent skills for Codex, Claude Code, OpenCode, frontend craft, analytics, and productivity.
 
+Catálogo completo de skills, versões, origem e instalação em ChatGPT, Claude, Codex e Antigravity: [CATALOGO-SKILLS.md](CATALOGO-SKILLS.md).
+
 ## Install
 
 ### Codex
@@ -52,6 +54,7 @@ claude plugin install teia@peep-skills
 claude plugin install abel-design-language@peep-skills
 claude plugin install peep-payments@peep-skills
 claude plugin install peep-email@peep-skills
+claude plugin install gestao-enxuta@peep-skills
 ```
 
 O plugin `peep-agents` versiona os subagentes operacionais da VPS (`gestor` e `deploy`); veja `plugins/peep-agents/README.md` para ligar por symlink em `~/.claude/agents/`.
@@ -92,6 +95,12 @@ Três skills para auditar a caixa, configurar filtros do Gmail e manter triagem,
 **Codex** · `$organizar-caixa-de-email` · `$configurar-filtros-gmail` · `$manter-triagem-email`.
 
 **Claude Code** · `/peep-email:organizar-caixa-de-email` · `/peep-email:configurar-filtros-gmail` · `/peep-email:manter-triagem-email`.
+
+---
+
+### gestao-enxuta
+
+Skill `ritmo-de-gest-o-enxuto`: pulse diário, planejamento de segunda, revisão de sexta e regra de pronto. Genérica, sem contexto particular.
 
 ---
 
