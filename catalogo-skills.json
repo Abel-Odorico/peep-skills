@@ -9,7 +9,7 @@
       "plugin": "abel-design-language",
       "visibilidade": "pública",
       "versao": "2.0.0",
-      "finalidade": "Referência à ADL oficial (manual v8.9, revisão 17.11.2026); não traz cópia. O plugin 1.0.0, cópia independente não oficial, está em historico/abel-design-language-plugin-1.0.0/",
+      "finalidade": "Referência à ADL oficial (manual v8.9, revisão 17.11.2026); não traz cópia. O plugin 1.0.0, cópia independente não oficial, está no repositório privado peep-skills-private (historico/abel-design-language-plugin-1.0.0/)",
       "skills": [
         "abel-design-language"
       ],
@@ -588,7 +588,7 @@
   "adl_historico": [
     {
       "versao": "plugin 1.0.0",
-      "local_atual": "historico/abel-design-language-plugin-1.0.0/",
+      "local_atual": "peep-skills-private: historico/abel-design-language-plugin-1.0.0/",
       "situacao": "cópia independente, não oficial; skills abel-ai-execution, abel-brand-core e abel-design-system removidas do plugin em 10/12/2026 por decisão do Abel"
     }
   ]

@@ -14,4 +14,4 @@ https://abel-adl-manual.abel-odorico.chatgpt.site
 - Antes de usar, abra o manual e confira se o rodapé ainda diz v8.9. Se mudou, vale o que está no manual.
 - Em cada peça ou projeto, registre a versão da ADL usada.
 
-Não use como referência a cópia antiga do plugin 1.0.0, guardada em `historico/abel-design-language-plugin-1.0.0/` como cópia independente não oficial (outra paleta). A conferência entre as duas está em `docs/ADL-REFERENCIA.md`.
+Não use como referência a cópia antiga do plugin 1.0.0, guardada no repositório privado peep-skills-private, em `historico/abel-design-language-plugin-1.0.0/`, como cópia independente não oficial (outra paleta). A conferência entre as duas está em `docs/ADL-REFERENCIA.md`.
