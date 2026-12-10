@@ -10,13 +10,13 @@ Gerado em 09/12/2026. Este repositório guarda só competências genéricas, exe
 
 ## Sobre a Abel Design Language (ADL)
 
-A fonte canônica é o manual oficial: https://abel-adl-manual.abel-odorico.chatgpt.site, versão v8.9 (Edição 01, revisão 17.11.2026, conferida em 09/12/2026). O plugin abel-design-language que está na main hoje é o 1.0.0, uma cópia independente e NÃO oficial (outra paleta, tipografia e regras). PENDENTE DO PR #5 do peep-skills: ele troca o plugin pela versão 2.0.0, que só aponta para o manual, e move o 1.0.0 para historico/abel-design-language-plugin-1.0.0/, com a conferência em docs/ADL-REFERENCIA.md. Enquanto o #5 não for mergeado, esses caminhos não existem na main. Em qualquer projeto, referencie o manual e registre a versão usada.
+A fonte canônica é o manual oficial: https://abel-adl-manual.abel-odorico.chatgpt.site, versão v8.9 (Edição 01, revisão 17.11.2026, conferida em 09/12/2026). O plugin abel-design-language está na versão 2.0.0: ele não traz cópia da ADL, só aponta para o manual e pede que cada projeto registre a versão usada. As três skills antigas do plugin 1.0.0 (abel-ai-execution, abel-brand-core e abel-design-system), uma cópia independente e NÃO oficial com outra paleta, tipografia e regras, saíram do plugin por decisão do Abel (10/12/2026) e ficam só como histórico identificado em historico/abel-design-language-plugin-1.0.0/. A conferência contra o manual está em docs/ADL-REFERENCIA.md. Em qualquer projeto, referencie o manual e registre a versão usada.
 
 ## Plugins públicos
 
 | Plugin | Versão | Finalidade | Skills | Dependências (pastas além do SKILL.md) | Autoria / origem |
 |---|---|---|---|---|---|
-| abel-design-language | 1.0.0 (2.0.0 pendente do PR #5) | Cópia independente e NÃO oficial da ADL; a oficial é o manual v8.9. Substituição por referência ao manual pendente do PR #5 | abel-ai-execution, abel-brand-core, abel-design-system | references | Abel Odorico |
+| abel-design-language | 2.0.0 | Referência à ADL oficial (manual v8.9, revisão 17.11.2026); não traz cópia. O plugin 1.0.0, cópia independente não oficial, está em historico/abel-design-language-plugin-1.0.0/ | abel-design-language | só SKILL.md | Abel Odorico |
 | agent-secret-access | 1.0.0 | Give an AI agent real access to a password vault without ever handing it a secret: scoped API tokens instead of forged sessions, metadata reads, create-with-pending-value, one-time delivery links, per-origin audit (human vs agent vs cli), and the failure modes that leak anyway. | agent-secret-access | só SKILL.md | Abel Odorico |
 | ai-image-generation | 1.0.0 | Generate and edit AI images with inference.sh models through the belt CLI. | ai-image-generation | só SKILL.md | skills-shell |
 | analytics-craft | 1.0.0 | Design and implement gerencial analytics panels - retention, cohort heatmap, health banners, WoW metrics. Turns raw data into executive insight. Anti-chart-soup. Use when building admin analytics or any metrics dashboard. | analytics-craft | só SKILL.md | Abel Odorico |
