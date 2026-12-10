@@ -1,0 +1,26 @@
+{
+  "name": "gestao-enxuta",
+  "version": "1.0.0",
+  "description": "Cadência de gestão enxuta: pulse diário, planejamento semanal e revisão de sexta.",
+  "author": {
+    "name": "Abel Odorico",
+    "url": "https://github.com/Abel-Odorico"
+  },
+  "homepage": "https://github.com/Abel-Odorico/peep-skills",
+  "repository": "https://github.com/Abel-Odorico/peep-skills",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Gestão Enxuta",
+    "shortDescription": "Cadência de gestão enxuta: pulse diário, planejamento semanal e revisão de sexta.",
+    "longDescription": "Três rituais (pulse diário, planejamento de segunda, revisão de sexta), um board operacional e uma regra de pronto, para times pequenos.",
+    "developerName": "Abel Odorico",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Monte a cadência de gestão enxuta para este time."
+    ]
+  }
+}
