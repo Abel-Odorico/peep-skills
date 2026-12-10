@@ -578,6 +578,22 @@
         "ref": "main"
       },
       "homepage": "https://github.com/Abel-Odorico/peep-skills"
+    },
+    {
+      "name": "gestao-enxuta",
+      "description": "Cadência de gestão enxuta: pulse diário, planejamento semanal e revisão de sexta.",
+      "author": {
+        "name": "Abel Odorico",
+        "url": "https://github.com/Abel-Odorico"
+      },
+      "category": "productivity",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/Abel-Odorico/peep-skills.git",
+        "path": "plugins/gestao-enxuta",
+        "ref": "main"
+      },
+      "homepage": "https://github.com/Abel-Odorico/peep-skills"
     }
   ]
 }

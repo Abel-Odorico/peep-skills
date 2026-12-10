@@ -1,0 +1,601 @@
+{
+  "gerado_em": "2026-12-09",
+  "repositorio": "Abel-Odorico/peep-skills",
+  "visibilidade": "pública",
+  "adl_fonte_canonica": "https://abel-adl-manual.abel-odorico.chatgpt.site",
+  "adl_versao_declarada_no_manual": "v8.9 (Edição 01, revisão 17.11.2026, conferida em 09/12/2026)",
+  "plugins": [
+    {
+      "plugin": "abel-design-language",
+      "visibilidade": "pública",
+      "versao": "1.0.0",
+      "finalidade": "Cópia independente e NÃO oficial da ADL; a oficial é o manual v8.9. Substituição por referência ao manual pendente do PR #5",
+      "skills": [
+        "abel-ai-execution",
+        "abel-brand-core",
+        "abel-design-system"
+      ],
+      "dependencias": [
+        "references"
+      ],
+      "autoria": "Abel Odorico",
+      "repositorio": "https://github.com/Abel-Odorico/peep-skills",
+      "origem_upstream": "",
+      "referencia_oficial": "https://abel-adl-manual.abel-odorico.chatgpt.site",
+      "versao_pendente": "2.0.0 (PR #5)"
+    },
+    {
+      "plugin": "agent-secret-access",
+      "visibilidade": "pública",
+      "versao": "1.0.0",
+      "finalidade": "Give an AI agent real access to a password vault without ever handing it a secret: scoped API tokens instead of forged sessions, metadata reads, create-with-pending-value, one-time delivery links, per-origin audit (human vs agent vs cli), and the failure modes that leak anyway.",
+      "skills": [
+        "agent-secret-access"
+      ],
+      "dependencias": [],
+      "autoria": "Abel Odorico",
+      "repositorio": "https://github.com/Abel-Odorico/peep-skills",
+      "origem_upstream": ""
+    },
+    {
+      "plugin": "ai-image-generation",
+      "visibilidade": "pública",
+      "versao": "1.0.0",
+      "finalidade": "Generate and edit AI images with inference.sh models through the belt CLI.",
+      "skills": [
+        "ai-image-generation"
+      ],
+      "dependencias": [],
+      "autoria": "skills-shell",
+      "repositorio": "https://github.com/Abel-Odorico/peep-skills",
+      "origem_upstream": ""
+    },
+    {
+      "plugin": "analytics-craft",
+      "visibilidade": "pública",
+      "versao": "1.0.0",
+      "finalidade": "Design and implement gerencial analytics panels — retention, cohort heatmap, health banners, WoW metrics. Turns raw data into executive insight. Anti-chart-soup. Use when building admin analytics or any metrics dashboard.",
+      "skills": [
+        "analytics-craft"
+      ],
+      "dependencias": [],
+      "autoria": "Abel Odorico",
+      "repositorio": "https://github.com/Abel-Odorico/peep-skills",
+      "origem_upstream": ""
+    },
+    {
+      "plugin": "archify",
+      "visibilidade": "pública",
+      "versao": "2.11.0",
+      "finalidade": "Generate professional architecture, workflow, sequence, data-flow, and lifecycle diagrams as self-contained HTML files with SVG, dark/light theme toggle, and PNG/JPEG/WebP/SVG export. Accepts plain-language descriptions or pasted Mermaid code. Typed JSON IR + schema validation + layout checks, zero runtime dependencies (Node >=18).",
+      "skills": [
+        "archify"
+      ],
+      "dependencias": [
+        "scripts",
+        "assets"
+      ],
+      "autoria": "tt-a1i",
+      "repositorio": "https://github.com/Abel-Odorico/peep-skills",
+      "origem_upstream": ""
+    },
+    {
+      "plugin": "caveman",
+      "visibilidade": "pública",
+      "versao": "1.0.0",
+      "finalidade": "Ultra-compressed communication mode. Cuts ~75% of tokens while keeping full technical accuracy by speaking like a caveman.",
+      "skills": [
+        "caveman-commit",
+        "caveman-help",
+        "caveman-review",
+        "caveman",
+        "compress"
+      ],
+      "dependencias": [
+        "scripts",
+        "hooks"
+      ],
+      "autoria": "Julius Brussee",
+      "repositorio": "",
+      "origem_upstream": ""
+    },
+    {
+      "plugin": "fable",
+      "visibilidade": "pública",
+      "versao": "1.4.0",
+      "finalidade": "The Fable Workflow: Claude Fable 5's working method as four skills. Think (fable-method: classify, define done, gather evidence, act surgically, verify by observation, report outcome-first), act (fable-loop), prove (fable-judge: adversarial verification of finished work — weakened tests, false completion, scope creep, unauthorized actions), grow (fable-domain). Ships its own eval scenarios.",
+      "skills": [
+        "fable-domain",
+        "fable-judge",
+        "fable-loop",
+        "fable-method"
+      ],
+      "dependencias": [
+        "eval",
+        "references"
+      ],
+      "autoria": "Sahir619",
+      "repositorio": "https://github.com/Abel-Odorico/peep-skills",
+      "origem_upstream": "88b5cf36b10ee3679e08ee0f0181b9774d481508"
+    },
+    {
+      "plugin": "fastapi-auth",
+      "visibilidade": "pública",
+      "versao": "1.0.0",
+      "finalidade": "Complete auth system for FastAPI: JWT + bcrypt login/register, forgot/reset-password email flow (antisnoop 202, 60min token, RFC headers), rate limiting, Alembic migrations alongside legacy DDL, and the gotchas that cause prod incidents.",
+      "skills": [
+        "fastapi-auth"
+      ],
+      "dependencias": [],
+      "autoria": "Abel Odorico",
+      "repositorio": "https://github.com/Abel-Odorico/peep-skills",
+      "origem_upstream": ""
+    },
+    {
+      "plugin": "find-skills",
+      "visibilidade": "pública",
+      "versao": "1.0.0",
+      "finalidade": "Discover and install agent skills from the open skills ecosystem.",
+      "skills": [
+        "find-skills"
+      ],
+      "dependencias": [],
+      "autoria": "Vercel Labs",
+      "repositorio": "https://github.com/Abel-Odorico/peep-skills",
+      "origem_upstream": ""
+    },
+    {
+      "plugin": "forge-agent-loop",
+      "visibilidade": "pública",
+      "versao": "1.0.0",
+      "finalidade": "Projeta loops de agentes verificáveis, retomáveis e portáteis entre Codex, Claude Code e OpenCode.",
+      "skills": [
+        "forge-agent-loop"
+      ],
+      "dependencias": [
+        "scripts",
+        "references"
+      ],
+      "autoria": "Abel Odorico",
+      "repositorio": "https://github.com/Abel-Odorico/peep-skills",
+      "origem_upstream": ""
+    },
+    {
+      "plugin": "frontend-craft",
+      "visibilidade": "pública",
+      "versao": "1.0.0",
+      "finalidade": "Build memorable, production-grade frontend interfaces. Anti-AI-slop. Bold aesthetics + rigorous craft systems.",
+      "skills": [
+        "frontend-craft"
+      ],
+      "dependencias": [
+        "references"
+      ],
+      "autoria": "Abel Odorico",
+      "repositorio": "https://github.com/Abel-Odorico/peep-skills",
+      "origem_upstream": ""
+    },
+    {
+      "plugin": "gestao-enxuta",
+      "visibilidade": "pública",
+      "versao": "1.0.0",
+      "finalidade": "Cadência de gestão enxuta: pulse diário, planejamento semanal e revisão de sexta.",
+      "skills": [
+        "ritmo-de-gest-o-enxuto"
+      ],
+      "dependencias": [],
+      "autoria": "Abel Odorico",
+      "repositorio": "https://github.com/Abel-Odorico/peep-skills",
+      "origem_upstream": ""
+    },
+    {
+      "plugin": "graphify",
+      "visibilidade": "pública",
+      "versao": "0.9.20",
+      "finalidade": "Turn code, schemas, infrastructure and documents into a persistent, queryable knowledge graph.",
+      "skills": [
+        "graphify"
+      ],
+      "dependencias": [
+        "references"
+      ],
+      "autoria": "Graphify Labs",
+      "repositorio": "https://github.com/Graphify-Labs/graphify",
+      "origem_upstream": ""
+    },
+    {
+      "plugin": "impeccable",
+      "visibilidade": "pública",
+      "versao": "3.9.1",
+      "finalidade": "Design fluency for frontend implementation, critique, polish, accessibility and anti-pattern detection.",
+      "skills": [
+        "impeccable"
+      ],
+      "dependencias": [
+        "scripts"
+      ],
+      "autoria": "Paul Bakaus",
+      "repositorio": "https://github.com/pbakaus/impeccable",
+      "origem_upstream": ""
+    },
+    {
+      "plugin": "mjolnir",
+      "visibilidade": "pública",
+      "versao": "1.0.0",
+      "finalidade": "Context Operating System for coding agents: loads the right context, not the maximum. Progressive expansion (structure → signatures → single method → file), investigate-don't-search, output compression and secret guard. Ships a zero-dependency Python toolkit. ~68% fewer tokens on broad comprehension tasks.",
+      "skills": [
+        "mjolnir"
+      ],
+      "dependencias": [
+        "scripts",
+        "references"
+      ],
+      "autoria": "Antonio Costa Lopes",
+      "repositorio": "https://github.com/Abel-Odorico/peep-skills",
+      "origem_upstream": ""
+    },
+    {
+      "plugin": "multi-provider-ai",
+      "visibilidade": "pública",
+      "versao": "1.0.0",
+      "finalidade": "Route AI requests across OpenRouter and Google Gemini with automatic fallback. Config stored in DB (no redeploy on key change), per-provider model selection, structured JSON output with repair, token budget per provider. Works with FastAPI, Express, or any Python/Node backend.",
+      "skills": [
+        "multi-provider-ai"
+      ],
+      "dependencias": [],
+      "autoria": "Abel Odorico",
+      "repositorio": "https://github.com/Abel-Odorico/peep-skills",
+      "origem_upstream": ""
+    },
+    {
+      "plugin": "notebooklm",
+      "visibilidade": "pública",
+      "versao": "0.8.0-rc.1",
+      "finalidade": "Automate Google NotebookLM research, grounded chat, source management and artifact generation through its CLI.",
+      "skills": [
+        "notebooklm"
+      ],
+      "dependencias": [
+        "references"
+      ],
+      "autoria": "Teng Lin",
+      "repositorio": "https://github.com/teng-lin/notebooklm-py",
+      "origem_upstream": ""
+    },
+    {
+      "plugin": "obsidian",
+      "visibilidade": "pública",
+      "versao": "1.0.1",
+      "finalidade": "Create and edit Obsidian Markdown, Bases, JSON Canvas files and clean web content for vaults.",
+      "skills": [
+        "defuddle",
+        "json-canvas",
+        "obsidian-bases",
+        "obsidian-cli",
+        "obsidian-markdown"
+      ],
+      "dependencias": [
+        "references"
+      ],
+      "autoria": "Steph Ango",
+      "repositorio": "https://github.com/kepano/obsidian-skills",
+      "origem_upstream": ""
+    },
+    {
+      "plugin": "passkey-auth",
+      "visibilidade": "pública",
+      "versao": "1.0.0",
+      "finalidade": "Add passkey login (WebAuthn — Face ID, Touch ID, Windows Hello) with zero new dependencies: getPublicKey() gives you SPKI so you never parse CBOR. The 7 server-side checks, discoverable credentials, the sign-count clone check with synced-passkey caveat, and a synthetic test suite that proves the flow without a phone.",
+      "skills": [
+        "passkey-auth"
+      ],
+      "dependencias": [],
+      "autoria": "Abel Odorico",
+      "repositorio": "https://github.com/Abel-Odorico/peep-skills",
+      "origem_upstream": ""
+    },
+    {
+      "plugin": "peep-agents",
+      "visibilidade": "pública",
+      "versao": "1.0.0",
+      "finalidade": "Subagentes operacionais da VPS Peep: gestor (validador cético de trabalho concluído, roda o protocolo fable-judge) e deploy (executor de publicação com gate de autorização — só age com citação literal do usuário).",
+      "skills": [],
+      "dependencias": [],
+      "autoria": "Abel Odorico",
+      "repositorio": "https://github.com/Abel-Odorico/peep-skills",
+      "origem_upstream": ""
+    },
+    {
+      "plugin": "peep-email",
+      "visibilidade": "pública",
+      "versao": "1.0.0",
+      "finalidade": "Organize caixas de e-mail, configure filtros do Gmail e mantenha a triagem por projeto.",
+      "skills": [
+        "configurar-filtros-gmail",
+        "manter-triagem-email",
+        "organizar-caixa-de-email"
+      ],
+      "dependencias": [
+        "references"
+      ],
+      "autoria": "Abel Odorico",
+      "repositorio": "https://github.com/Abel-Odorico/peep-skills",
+      "origem_upstream": ""
+    },
+    {
+      "plugin": "peep-payments",
+      "visibilidade": "pública",
+      "versao": "1.0.0",
+      "finalidade": "Configure e concilie Pix da Appmax e da Efí, da homologação à baixa no checkout.",
+      "skills": [
+        "integrar-appmax",
+        "integrar-efi"
+      ],
+      "dependencias": [
+        "references"
+      ],
+      "autoria": "Abel Odorico",
+      "repositorio": "https://github.com/Abel-Odorico/peep-skills",
+      "origem_upstream": ""
+    },
+    {
+      "plugin": "ponytail",
+      "visibilidade": "pública",
+      "versao": "4.8.4",
+      "finalidade": "Lazy senior developer mode: YAGNI, standard library first, minimal correct code and over-engineering reviews.",
+      "skills": [
+        "ponytail-audit",
+        "ponytail-debt",
+        "ponytail-gain",
+        "ponytail-help",
+        "ponytail-review",
+        "ponytail"
+      ],
+      "dependencias": [],
+      "autoria": "Dietrich Gebert",
+      "repositorio": "https://github.com/DietrichGebert/ponytail",
+      "origem_upstream": ""
+    },
+    {
+      "plugin": "pwa-craft",
+      "visibilidade": "pública",
+      "versao": "1.0.0",
+      "finalidade": "Ship a production PWA: service worker with cache versioning, network-first API + cache-first assets, offline fallback page, iOS safe-area support, install prompt (beforeinstallprompt + iOS detection), and the gotchas that break PWAs silently.",
+      "skills": [
+        "pwa-craft"
+      ],
+      "dependencias": [],
+      "autoria": "Abel Odorico",
+      "repositorio": "https://github.com/Abel-Odorico/peep-skills",
+      "origem_upstream": ""
+    },
+    {
+      "plugin": "sandeco-loop",
+      "visibilidade": "pública",
+      "versao": "2.0.0",
+      "finalidade": "Forja loops de agente verificáveis, retomáveis e portáteis entre Codex, Claude Code e OpenCode — com check externo, estado em disco, guardrails e parada nomeada. Inspirado na Sandeco Loop original, evoluído para o ecossistema Peep.",
+      "skills": [
+        "sandeco-loop"
+      ],
+      "dependencias": [
+        "scripts",
+        "references"
+      ],
+      "autoria": "Abel Odorico",
+      "repositorio": "https://github.com/Abel-Odorico/peep-skills",
+      "origem_upstream": ""
+    },
+    {
+      "plugin": "scroll-world",
+      "visibilidade": "pública",
+      "versao": "0.3.0",
+      "finalidade": "Build an immersive scroll-scrubbed 'fly through the world' landing page for any industry or brand using Higgsfield. As the visitor scrolls, a pre-rendered camera flies from outside each scene into its interior, then flows on to the next scene with no cuts — one continuous connected flight.",
+      "skills": [
+        "scroll-world"
+      ],
+      "dependencias": [
+        "references"
+      ],
+      "autoria": "cyw",
+      "repositorio": "https://github.com/Abel-Odorico/peep-skills",
+      "origem_upstream": ""
+    },
+    {
+      "plugin": "security-hardening-loop",
+      "visibilidade": "pública",
+      "versao": "1.0.0",
+      "finalidade": "Loop autônomo de hardening: escaneia vulnerabilidades (metodologia security-review) e as corrige uma a uma com check operacional pós-fix, rollback automático via git, estado retomável e paradas nomeadas. Complemento do security-review: um relata, o outro conserta.",
+      "skills": [
+        "security-hardening-loop"
+      ],
+      "dependencias": [
+        "references"
+      ],
+      "autoria": "Abel Odorico",
+      "repositorio": "https://github.com/Abel-Odorico/peep-skills",
+      "origem_upstream": ""
+    },
+    {
+      "plugin": "security-review",
+      "visibilidade": "pública",
+      "versao": "1.0.0",
+      "finalidade": "AI-powered codebase security scanner that reasons like a security researcher — traces data flows, audits dependencies, hunts secrets and proposes patches with severity ratings. From github/awesome-copilot.",
+      "skills": [
+        "security-review"
+      ],
+      "dependencias": [
+        "references"
+      ],
+      "autoria": "GitHub",
+      "repositorio": "https://github.com/Abel-Odorico/peep-skills",
+      "origem_upstream": ""
+    },
+    {
+      "plugin": "seo-mestre",
+      "visibilidade": "pública",
+      "versao": "2.0.0",
+      "finalidade": "Auditoria e arquitetura SEO multiagente: SEO técnico, PageSpeed/Core Web Vitals, acessibilidade, AEO, GEO/AIO, crawlers de LLM, schema, SEO local, WordPress e conversão. Nota 0-100, plano 24h/7d/30d/90d. Framework original de Dante Testa.",
+      "skills": [
+        "seo-mestre"
+      ],
+      "dependencias": [
+        "references"
+      ],
+      "autoria": "Dante Testa",
+      "repositorio": "https://github.com/Abel-Odorico/peep-skills",
+      "origem_upstream": ""
+    },
+    {
+      "plugin": "shadcn",
+      "visibilidade": "pública",
+      "versao": "1.0.0",
+      "finalidade": "Manage shadcn/ui components and projects: adding, searching, debugging, styling, and composing UI.",
+      "skills": [
+        "shadcn"
+      ],
+      "dependencias": [
+        "assets"
+      ],
+      "autoria": "shadcn",
+      "repositorio": "https://github.com/Abel-Odorico/peep-skills",
+      "origem_upstream": ""
+    },
+    {
+      "plugin": "skill-creator",
+      "visibilidade": "pública",
+      "versao": "1.0.0",
+      "finalidade": "Create, modify, evaluate, benchmark, and improve agent skills.",
+      "skills": [
+        "skill-creator"
+      ],
+      "dependencias": [
+        "scripts",
+        "assets",
+        "references"
+      ],
+      "autoria": "Anthropic",
+      "repositorio": "https://github.com/Abel-Odorico/peep-skills",
+      "origem_upstream": ""
+    },
+    {
+      "plugin": "teia",
+      "visibilidade": "pública",
+      "versao": "1.0.0",
+      "finalidade": "Auditoria de conectividade de um projeto web (PHP, Node, o que for): mapeia todo caminho como grafo, classifica cada página/endpoint/include em conectado, órfão, beco-sem-saída, ilha ou morto, e entrega plano de reconexão ou remoção segura.",
+      "skills": [
+        "teia"
+      ],
+      "dependencias": [
+        "references"
+      ],
+      "autoria": "Abel Odorico",
+      "repositorio": "https://github.com/Abel-Odorico/peep-skills",
+      "origem_upstream": ""
+    },
+    {
+      "plugin": "telegram-admin-bot",
+      "visibilidade": "pública",
+      "versao": "1.0.0",
+      "finalidade": "Wire up a Telegram bot for SaaS admin: daily reports, interactive webhook menu, new-user notifications, broadcast messages. Covers webhook security (secret token + allowlist), HTML parse_mode (never MarkdownV2), html.escape() for dynamic values, inline keyboard menus with editMessageText, and the common breakage points.",
+      "skills": [
+        "telegram-admin-bot"
+      ],
+      "dependencias": [],
+      "autoria": "Abel Odorico",
+      "repositorio": "https://github.com/Abel-Odorico/peep-skills",
+      "origem_upstream": ""
+    },
+    {
+      "plugin": "tv-dashboard",
+      "visibilidade": "pública",
+      "versao": "1.0.0",
+      "finalidade": "TV / presentation dashboards for SaaS: a full-screen panel that runs by itself on a TV, animated D3 indicators in rotation, a stock-ticker strip, per-account data isolation, device tokens with minimal scope, Netflix-style pairing by code + QR, a #fragment direct link, a JSON API from the same data function, and Android TV WebView embedding.",
+      "skills": [
+        "tv-dashboard"
+      ],
+      "dependencias": [
+        "references"
+      ],
+      "autoria": "Abel Odorico",
+      "repositorio": "https://github.com/Abel-Odorico/peep-skills",
+      "origem_upstream": ""
+    },
+    {
+      "plugin": "using-superpowers",
+      "visibilidade": "pública",
+      "versao": "1.0.0",
+      "finalidade": "Require skill discovery and invocation before agent responses and actions.",
+      "skills": [
+        "using-superpowers"
+      ],
+      "dependencias": [
+        "references"
+      ],
+      "autoria": "Jesse Vincent",
+      "repositorio": "https://github.com/Abel-Odorico/peep-skills",
+      "origem_upstream": ""
+    },
+    {
+      "plugin": "vercel-react-best-practices",
+      "visibilidade": "pública",
+      "versao": "1.0.0",
+      "finalidade": "React and Next.js performance optimization guidelines from Vercel Engineering.",
+      "skills": [
+        "vercel-react-best-practices"
+      ],
+      "dependencias": [],
+      "autoria": "Vercel",
+      "repositorio": "https://github.com/Abel-Odorico/peep-skills",
+      "origem_upstream": ""
+    },
+    {
+      "plugin": "watch",
+      "visibilidade": "pública",
+      "versao": "0.2.0",
+      "finalidade": "Watch video URLs or local files using captions, scene-aware frames and optional Whisper transcription.",
+      "skills": [
+        "watch"
+      ],
+      "dependencias": [
+        "scripts"
+      ],
+      "autoria": "Bradley Bonanno",
+      "repositorio": "https://github.com/bradautomates/claude-video",
+      "origem_upstream": ""
+    },
+    {
+      "plugin": "web-push",
+      "visibilidade": "pública",
+      "versao": "1.0.0",
+      "finalidade": "Implement Web Push notifications (VAPID) for PWAs — backend subscription management, per-type routing, service worker integration, tag collision fix. Works with FastAPI, Express, Django. Use when adding push notifications to any web app.",
+      "skills": [
+        "web-push"
+      ],
+      "dependencias": [],
+      "autoria": "Abel Odorico",
+      "repositorio": "https://github.com/Abel-Odorico/peep-skills",
+      "origem_upstream": ""
+    },
+    {
+      "plugin": "whatsapp-anti-ban",
+      "visibilidade": "pública",
+      "versao": "1.0.0",
+      "finalidade": "Anti-ban pacing engine for WhatsApp automation (Evolution API, WAHA, any HTTP gateway): quiet hours, throttle+jitter, warm-up caps by number age, daily send cap, STOP-keyword opt-out. Redis/DB-backed shared state, fail-closed by design.",
+      "skills": [
+        "whatsapp-anti-ban"
+      ],
+      "dependencias": [],
+      "autoria": "Abel Odorico",
+      "repositorio": "https://github.com/Abel-Odorico/peep-skills",
+      "origem_upstream": ""
+    }
+  ],
+  "adl_historico": [
+    {
+      "versao": "plugin 1.0.0",
+      "local_atual": "plugins/abel-design-language (main)",
+      "local_apos_pr_5": "historico/abel-design-language-plugin-1.0.0/",
+      "situacao": "cópia independente, não oficial; movimentação pendente do PR #5"
+    }
+  ]
+}
