@@ -1,0 +1,26 @@
+{
+  "name": "abel-design-language",
+  "version": "1.0.0",
+  "description": "Sistema de marca pessoal do Abel (ADL) — voz, tokens visuais medidos em WCAG, composição de página (arquétipos, recusas de default, coreografia) e checklist de execução para qualquer IA gerar dossiê, relatório ou explicador em nome dele. Não sobrescreve identidade de projeto cliente.",
+  "author": {
+    "name": "Abel Odorico",
+    "url": "https://github.com/Abel-Odorico"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Abel Design Language",
+    "shortDescription": "Marca pessoal do Abel: voz, tokens WCAG, composição de página e checklist de execução.",
+    "longDescription": "Sistema de marca pessoal do Abel (ADL) — voz, tokens visuais medidos em WCAG, composição de página (arquétipos, recusas de default, coreografia) e checklist de execução para qualquer IA gerar dossiê, relatório ou explicador em nome dele. Não sobrescreve identidade de projeto cliente.",
+    "developerName": "Abel Odorico",
+    "category": "Design",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Gere este dossiê/relatório pessoal usando a Abel Design Language."
+    ]
+  },
+  "homepage": "https://github.com/Abel-Odorico/peep-skills",
+  "repository": "https://github.com/Abel-Odorico/peep-skills"
+}

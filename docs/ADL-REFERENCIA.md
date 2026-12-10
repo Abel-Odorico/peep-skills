@@ -10,7 +10,7 @@ Decisão do Abel (09/12/2026, 22:22 BRT): a ADL v8.1 não é oficial. Os projeto
 
 ## O plugin abel-design-language deste repositório
 
-O plugin plugins/abel-design-language (versão 1.0.0 do plugin) é uma cópia independente e antiga da ADL. Ele ficou onde estava, sem alteração, até o Abel decidir o destino. Conferência contra o oficial v8.9:
+O plugin abel-design-language 1.0.0 é uma cópia independente e antiga da ADL. Conferência contra o oficial v8.9:
 
 | Elemento | Manual oficial v8.9 | Plugin abel-design-language 1.0.0 |
 |---|---|---|
@@ -23,3 +23,13 @@ O plugin plugins/abel-design-language (versão 1.0.0 do plugin) é uma cópia in
 | Profundidade | sem sombra em cards; hover sobe 4 px | sombras (--shadow-1, --shadow-2) |
 
 Conclusão: o plugin não representa a ADL oficial. Quem usar este repositório deve seguir o manual oficial.
+
+## Destino do plugin 1.0.0 (decisão de 09/12/2026)
+
+Conforme a regra do Abel (fonte única no manual oficial; versões antigas como histórico identificado):
+
+- O plugin 1.0.0 foi movido, sem alteração de conteúdo, para `historico/abel-design-language-plugin-1.0.0/plugin/`, com `LEIA-ME.md` que o identifica como cópia independente e não oficial.
+- No lugar, `plugins/abel-design-language` agora é só uma referência ao manual oficial v8.9 (manifestos Claude e Codex, versão 2.0.0, e a skill `skills/abel-design-language/SKILL.md`). O nome da pasta foi mantido para não quebrar as entradas dos marketplaces.
+- Marketplaces `.claude-plugin/marketplace.json` e `.agents/plugins/marketplace.json`: a descrição da entrada abel-design-language passou a apontar para o manual oficial v8.9. Caminho e formato das entradas ficaram iguais.
+- Catálogo (`CATALOGO-SKILLS.md` e `catalogo-skills.json`): existe só no PR #4 (branch feat/catalogo-publico-e-gestao-enxuta-2026-12-09), não na main nem neste PR. Ajuste proposto para o PR #4: na tabela de plugins públicos, a linha abel-design-language passa a versão 2.0.0, finalidade "Referência à ADL oficial (manual v8.9); o plugin 1.0.0, cópia independente não oficial, está em historico/abel-design-language-plugin-1.0.0/", skills "abel-design-language". No texto "Sobre a Abel Design Language (ADL)", trocar "use-o só como histórico" por "está em historico/abel-design-language-plugin-1.0.0/" e remover "conferência completa ... pendente", porque ela está neste documento.
+- `check_catalog.py`: continua com os mesmos 7 erros que já existiam na main.

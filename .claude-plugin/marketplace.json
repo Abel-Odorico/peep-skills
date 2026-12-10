@@ -520,7 +520,7 @@
     },
     {
       "name": "abel-design-language",
-      "description": "Sistema de marca pessoal do Abel (ADL) — voz, tokens visuais medidos em WCAG, composição de página (arquétipos, recusas de default, coreografia) e checklist de execução para qualquer IA gerar dossiê, relatório ou explicador em nome dele. Não sobrescreve identidade de projeto cliente.",
+      "description": "Referência à Abel Design Language (ADL) oficial, publicada no manual oficial https://abel-adl-manual.abel-odorico.chatgpt.site (v8.9, revisão 17.11.2026, conferido em 09/12/2026). O plugin não traz cópia da ADL: aponta para o manual e pede que cada projeto registre a versão usada. O antigo plugin 1.0.0, cópia independente não oficial com outra paleta, está em historico/.",
       "author": {
         "name": "Abel Odorico"
       },

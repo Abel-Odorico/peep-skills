@@ -1,16 +1,16 @@
 {
   "name": "abel-design-language",
-  "version": "1.0.0",
-  "description": "Sistema de marca pessoal do Abel (ADL) — voz, tokens visuais medidos em WCAG, composição de página (arquétipos, recusas de default, coreografia) e checklist de execução para qualquer IA gerar dossiê, relatório ou explicador em nome dele. Não sobrescreve identidade de projeto cliente.",
+  "version": "2.0.0",
+  "description": "Referência à Abel Design Language (ADL) oficial, publicada no manual oficial https://abel-adl-manual.abel-odorico.chatgpt.site (v8.9, revisão 17.11.2026, conferido em 09/12/2026). O plugin não traz cópia da ADL: aponta para o manual e pede que cada projeto registre a versão usada. O antigo plugin 1.0.0, cópia independente não oficial com outra paleta, está em historico/.",
   "author": {
     "name": "Abel Odorico",
     "url": "https://github.com/Abel-Odorico"
   },
   "skills": "./skills/",
   "interface": {
-    "displayName": "Abel Design Language",
-    "shortDescription": "Marca pessoal do Abel: voz, tokens WCAG, composição de página e checklist de execução.",
-    "longDescription": "Sistema de marca pessoal do Abel (ADL) — voz, tokens visuais medidos em WCAG, composição de página (arquétipos, recusas de default, coreografia) e checklist de execução para qualquer IA gerar dossiê, relatório ou explicador em nome dele. Não sobrescreve identidade de projeto cliente.",
+    "displayName": "Abel Design Language (referência ao manual oficial v8.9)",
+    "shortDescription": "Aponta para o manual oficial da ADL; não traz cópia própria.",
+    "longDescription": "Referência à Abel Design Language (ADL) oficial, publicada no manual oficial https://abel-adl-manual.abel-odorico.chatgpt.site (v8.9, revisão 17.11.2026, conferido em 09/12/2026). O plugin não traz cópia da ADL: aponta para o manual e pede que cada projeto registre a versão usada. O antigo plugin 1.0.0, cópia independente não oficial com outra paleta, está em historico/.",
     "developerName": "Abel Odorico",
     "category": "Design",
     "capabilities": [
@@ -18,7 +18,7 @@
       "Write"
     ],
     "defaultPrompt": [
-      "Gere este dossiê/relatório pessoal usando a Abel Design Language."
+      "Qual é a fonte oficial da Abel Design Language e qual versão está vigente?"
     ]
   },
   "homepage": "https://github.com/Abel-Odorico/peep-skills",
