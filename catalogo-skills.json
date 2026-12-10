@@ -8,17 +8,21 @@
     {
       "plugin": "abel-design-language",
       "visibilidade": "pública",
-      "versao": "2.0.0",
-      "finalidade": "Referência à ADL oficial (manual v8.9); o plugin 1.0.0, cópia independente não oficial, está em historico/abel-design-language-plugin-1.0.0/",
+      "versao": "1.0.0",
+      "finalidade": "Cópia independente e NÃO oficial da ADL; a oficial é o manual v8.9. Substituição por referência ao manual pendente do PR #5",
       "skills": [
-        "abel-design-language"
+        "abel-ai-execution",
+        "abel-brand-core",
+        "abel-design-system"
       ],
-      "dependencias": [],
+      "dependencias": [
+        "references"
+      ],
       "autoria": "Abel Odorico",
       "repositorio": "https://github.com/Abel-Odorico/peep-skills",
       "origem_upstream": "",
       "referencia_oficial": "https://abel-adl-manual.abel-odorico.chatgpt.site",
-      "versao_adl": "v8.9"
+      "versao_pendente": "2.0.0 (PR #5)"
     },
     {
       "plugin": "agent-secret-access",
@@ -589,8 +593,9 @@
   "adl_historico": [
     {
       "versao": "plugin 1.0.0",
-      "local": "historico/abel-design-language-plugin-1.0.0/",
-      "situacao": "cópia independente, não oficial"
+      "local_atual": "plugins/abel-design-language (main)",
+      "local_apos_pr_5": "historico/abel-design-language-plugin-1.0.0/",
+      "situacao": "cópia independente, não oficial; movimentação pendente do PR #5"
     }
   ]
 }
