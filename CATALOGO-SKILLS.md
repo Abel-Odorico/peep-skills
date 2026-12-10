@@ -10,13 +10,13 @@ Gerado em 09/12/2026. Este repositório guarda só competências genéricas, exe
 
 ## Sobre a Abel Design Language (ADL)
 
-A fonte canônica é o manual oficial: https://abel-adl-manual.abel-odorico.chatgpt.site. Em 09/12/2026 a página inicial declarava v8.9. O plugin abel-design-language deste repositório (versão 1.0.0 do plugin) é uma cópia independente e NÃO é a versão oficial: use-o só como histórico e, em qualquer projeto, referencie o manual e registre a versão usada. Uma conferência completa do plugin contra o manual está pendente (outra frente do Abel).
+A fonte canônica é o manual oficial: https://abel-adl-manual.abel-odorico.chatgpt.site, versão v8.9 (Edição 01, revisão 17.11.2026, conferida em 09/12/2026). O plugin abel-design-language 2.0.0 deste repositório só aponta para o manual e pede que cada projeto registre a versão usada. O antigo plugin 1.0.0, cópia independente e NÃO oficial, está em historico/abel-design-language-plugin-1.0.0/. A conferência dele contra o manual está em docs/ADL-REFERENCIA.md.
 
 ## Plugins públicos
 
 | Plugin | Versão | Finalidade | Skills | Dependências (pastas além do SKILL.md) | Autoria / origem |
 |---|---|---|---|---|---|
-| abel-design-language | 1.0.0 | Sistema de marca pessoal do Abel (ADL) - voz, tokens visuais medidos em WCAG, composição de página (arquétipos, recusas de default, coreografia) e checklist de execução para qualquer IA gerar dossiê, relatório ou explicador em nome dele. Não sobrescreve identidade de projeto cliente. | abel-ai-execution, abel-brand-core, abel-design-system | references | Abel Odorico |
+| abel-design-language | 2.0.0 | Referência à ADL oficial (manual v8.9); o plugin 1.0.0, cópia independente não oficial, está em historico/abel-design-language-plugin-1.0.0/ | abel-design-language | só SKILL.md | Abel Odorico |
 | agent-secret-access | 1.0.0 | Give an AI agent real access to a password vault without ever handing it a secret: scoped API tokens instead of forged sessions, metadata reads, create-with-pending-value, one-time delivery links, per-origin audit (human vs agent vs cli), and the failure modes that leak anyway. | agent-secret-access | só SKILL.md | Abel Odorico |
 | ai-image-generation | 1.0.0 | Generate and edit AI images with inference.sh models through the belt CLI. | ai-image-generation | só SKILL.md | skills-shell |
 | analytics-craft | 1.0.0 | Design and implement gerencial analytics panels - retention, cohort heatmap, health banners, WoW metrics. Turns raw data into executive insight. Anti-chart-soup. Use when building admin analytics or any metrics dashboard. | analytics-craft | só SKILL.md | Abel Odorico |

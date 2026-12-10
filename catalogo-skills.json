@@ -3,24 +3,22 @@
   "repositorio": "Abel-Odorico/peep-skills",
   "visibilidade": "pública",
   "adl_fonte_canonica": "https://abel-adl-manual.abel-odorico.chatgpt.site",
-  "adl_versao_declarada_no_manual": "v8.9 (página inicial, 09/12/2026)",
+  "adl_versao_declarada_no_manual": "v8.9 (Edição 01, revisão 17.11.2026, conferida em 09/12/2026)",
   "plugins": [
     {
       "plugin": "abel-design-language",
       "visibilidade": "pública",
-      "versao": "1.0.0",
-      "finalidade": "Sistema de marca pessoal do Abel (ADL) — voz, tokens visuais medidos em WCAG, composição de página (arquétipos, recusas de default, coreografia) e checklist de execução para qualquer IA gerar dossiê, relatório ou explicador em nome dele. Não sobrescreve identidade de projeto cliente.",
+      "versao": "2.0.0",
+      "finalidade": "Referência à ADL oficial (manual v8.9); o plugin 1.0.0, cópia independente não oficial, está em historico/abel-design-language-plugin-1.0.0/",
       "skills": [
-        "abel-ai-execution",
-        "abel-brand-core",
-        "abel-design-system"
+        "abel-design-language"
       ],
-      "dependencias": [
-        "references"
-      ],
+      "dependencias": [],
       "autoria": "Abel Odorico",
       "repositorio": "https://github.com/Abel-Odorico/peep-skills",
-      "origem_upstream": ""
+      "origem_upstream": "",
+      "referencia_oficial": "https://abel-adl-manual.abel-odorico.chatgpt.site",
+      "versao_adl": "v8.9"
     },
     {
       "plugin": "agent-secret-access",
@@ -586,6 +584,13 @@
       "autoria": "Abel Odorico",
       "repositorio": "https://github.com/Abel-Odorico/peep-skills",
       "origem_upstream": ""
+    }
+  ],
+  "adl_historico": [
+    {
+      "versao": "plugin 1.0.0",
+      "local": "historico/abel-design-language-plugin-1.0.0/",
+      "situacao": "cópia independente, não oficial"
     }
   ]
 }
