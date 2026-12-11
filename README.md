@@ -55,6 +55,7 @@ claude plugin install abel-design-language@peep-skills
 claude plugin install peep-payments@peep-skills
 claude plugin install peep-email@peep-skills
 claude plugin install gestao-enxuta@peep-skills
+claude plugin install projetos-e-entregas@peep-skills
 ```
 
 O plugin `peep-agents` versiona os subagentes operacionais da VPS (`gestor` e `deploy`); veja `plugins/peep-agents/README.md` para ligar por symlink em `~/.claude/agents/`.
@@ -87,6 +88,26 @@ Os runtimes Python opcionais e fixados por commit podem ser instalados em
 ambientes virtuais isolados com `scripts/install-runtime-tools.sh`.
 
 ## Plugins
+
+### projetos-e-entregas
+
+Sete skills para organizar entregas de projeto.
+
+| Skill | Entrega |
+|---|---|
+| `mapear-processos` | Briefing, fluxos atual e futuro, playbook e plano de implantação |
+| `revisar-interface-acessivel` | Auditoria visual com evidências, prioridades e critérios de aceite |
+| `contar-historias-com-dados` | Narrativa executiva, gráficos e roteiro de apresentação |
+| `revisar-docx-com-rastreabilidade` | Cópia versionada e registro verificável das alterações |
+| `manter-kit-de-skills` | Inventário, paridade entre catálogos e testes de instalação |
+| `organizar-agenda-visual` | Legenda acessível e prévia de classificação semanal |
+| `produzir-video-de-treinamento` | Roteiro por cena, narração, legendas e validação da renderização |
+
+**Codex** · `$mapear-processos`
+
+**Claude Code** · `/projetos-e-entregas:mapear-processos`
+
+---
 
 ### peep-email
 

@@ -583,6 +583,25 @@
       "autoria": "Abel Odorico",
       "repositorio": "https://github.com/Abel-Odorico/peep-skills",
       "origem_upstream": ""
+    },
+    {
+      "plugin": "projetos-e-entregas",
+      "visibilidade": "pública",
+      "versao": "1.0.0",
+      "finalidade": "Métodos para mapear processos, revisar interfaces e documentos e preparar entregas visuais reutilizáveis.",
+      "skills": [
+        "mapear-processos",
+        "revisar-interface-acessivel",
+        "contar-historias-com-dados",
+        "revisar-docx-com-rastreabilidade",
+        "manter-kit-de-skills",
+        "organizar-agenda-visual",
+        "produzir-video-de-treinamento"
+      ],
+      "dependencias": [],
+      "autoria": "Abel Odorico",
+      "repositorio": "https://github.com/Abel-Odorico/peep-skills",
+      "origem_upstream": ""
     }
   ],
   "adl_historico": [

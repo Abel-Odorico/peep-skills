@@ -1,0 +1,26 @@
+{
+  "name": "projetos-e-entregas",
+  "version": "1.0.0",
+  "description": "Métodos para mapear processos, revisar interfaces e documentos e preparar entregas visuais reutilizáveis.",
+  "author": {
+    "name": "Abel Odorico",
+    "url": "https://github.com/Abel-Odorico"
+  },
+  "homepage": "https://github.com/Abel-Odorico/peep-skills",
+  "repository": "https://github.com/Abel-Odorico/peep-skills",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Projetos e Entregas",
+    "shortDescription": "Métodos para mapear processos, revisar interfaces e documentos e preparar entregas visuais reutilizáveis.",
+    "longDescription": "Mapeamento de processos, revisão documental e visual, narrativa com dados, treinamento em vídeo, agenda acessível e manutenção de kits de skills.",
+    "developerName": "Abel Odorico",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Mapeie este processo e transforme as descobertas em um plano de implantação."
+    ]
+  }
+}
