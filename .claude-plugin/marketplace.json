@@ -594,6 +594,22 @@
         "ref": "main"
       },
       "homepage": "https://github.com/Abel-Odorico/peep-skills"
+    },
+    {
+      "name": "projetos-e-entregas",
+      "description": "Métodos para mapear processos, revisar interfaces e documentos e preparar entregas visuais reutilizáveis.",
+      "author": {
+        "name": "Abel Odorico",
+        "url": "https://github.com/Abel-Odorico"
+      },
+      "category": "productivity",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/Abel-Odorico/peep-skills.git",
+        "path": "plugins/projetos-e-entregas",
+        "ref": "main"
+      },
+      "homepage": "https://github.com/Abel-Odorico/peep-skills"
     }
   ]
 }

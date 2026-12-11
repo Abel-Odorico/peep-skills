@@ -462,6 +462,18 @@
         "authentication": "ON_INSTALL"
       },
       "category": "Productivity"
+    },
+    {
+      "name": "projetos-e-entregas",
+      "source": {
+        "source": "local",
+        "path": "./plugins/projetos-e-entregas"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
     }
   ]
 }
