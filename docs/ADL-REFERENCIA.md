@@ -28,9 +28,9 @@ Conclusão: o plugin não representa a ADL oficial. Quem usar este repositório 
 
 Conforme a regra do Abel (fonte única no manual oficial; versões antigas como histórico identificado):
 
-- O plugin 1.0.0 foi movido, sem alteração de conteúdo, para `historico/abel-design-language-plugin-1.0.0/plugin/`, com `LEIA-ME.md` que o identifica como cópia independente e não oficial.
+- O plugin 1.0.0 foi movido, sem alteração de conteúdo, para `historico/abel-design-language-plugin-1.0.0/plugin/` e, em 10/12/2026, deste repositório público para o privado peep-skills-private (mesmo caminho), com `LEIA-ME.md` que o identifica como cópia independente e não oficial. O histórico do git deste repositório não foi reescrito.
 - No lugar, `plugins/abel-design-language` agora é só uma referência ao manual oficial v8.9 (manifestos Claude e Codex, versão 2.0.0, e a skill `skills/abel-design-language/SKILL.md`). O nome da pasta foi mantido para não quebrar as entradas dos marketplaces.
 - Marketplaces `.claude-plugin/marketplace.json` e `.agents/plugins/marketplace.json`: a descrição da entrada abel-design-language passou a apontar para o manual oficial v8.9. Caminho e formato das entradas ficaram iguais.
-- Catálogo (`CATALOGO-SKILLS.md` e `catalogo-skills.json`): atualizado neste PR. A linha do abel-design-language passa à versão 2.0.0, com a skill `abel-design-language`, e o texto da seção ADL aponta o plugin 1.0.0 em `historico/abel-design-language-plugin-1.0.0/`.
-- As skills antigas `abel-ai-execution`, `abel-brand-core` e `abel-design-system` saíram do plugin por decisão do Abel (10/12/2026) e ficam só em `historico/`, identificadas como não oficiais.
+- Catálogo (`CATALOGO-SKILLS.md` e `catalogo-skills.json`): atualizado neste PR. A linha do abel-design-language passa à versão 2.0.0, com a skill `abel-design-language`, e o texto da seção ADL aponta o plugin 1.0.0 no repositório privado peep-skills-private (`historico/abel-design-language-plugin-1.0.0/`).
+- As skills antigas `abel-ai-execution`, `abel-brand-core` e `abel-design-system` saíram do plugin por decisão do Abel (10/12/2026) e ficam só no histórico do repositório privado peep-skills-private, identificadas como não oficiais.
 - `check_catalog.py`: continua com os mesmos 7 erros que já existiam na main.
